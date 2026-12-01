@@ -1,0 +1,46 @@
+# Wechselzeit
+
+> Wechselzeit ist ein ruhiger, gemeinsamer Kalender für getrennte Eltern: Betreuungsplan, Tausch-Anfragen, Termine und Nachrichten an einem Ort. Android-App bei Google Play. Gratis für 1 Kind und beide Eltern; Familie Pro 3,99 € im Monat oder 29,99 € im Jahr.
+
+Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://wechselzeit.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
+
+## Was Wechselzeit macht
+
+- Betreuungsplan in 30 Sekunden: Betreuungsmodell (Wechselmodell Woche/Woche, 2-2-3, 2-2-5-5, jedes zweite Wochenende oder ein eigenes Muster über 1 bis 4 Wochen), Start-Datum und Uhrzeit der Übergabe wählen; Wechselzeit rechnet den Kalender für Monate im Voraus. Ferien, Feiertage und Urlaub als Ausnahme. Jeder Tag in der Farbe des Elternteils mit Buchstabe, auch bei Farbschwäche gut lesbar.
+- Tage tauschen: Tage antippen, „Tausch anfragen“, auf Wunsch mit Gegenangebot und kurzer Begründung. Der andere Elternteil sagt mit einem Tipp ja oder nein, bei einem Ja ändert sich der Plan für beide. Jede Anfrage und Antwort bleibt mit Datum und Uhrzeit im Verlauf.
+- Termine für das Kind (Arzt, Schule, Training) mit „wer bringt, wer holt“.
+- Nachrichten: eigener, sachlicher Verlauf für Absprachen zum Kind, optional mit Thema (Übergabe, Gesundheit, Schule, Geld). Gesendete Nachrichten lassen sich nachträglich nicht ändern und nicht löschen, die Uhrzeit kommt vom Server, gelesen wird angezeigt.
+- Kind-Mappe für beide: Arzt, Allergien, Größen, Schule.
+- Mit Familie Pro: Ausgaben fürs Kind mit Foto vom Beleg, der andere bestätigt oder lehnt mit Grund ab, offener Ausgleich steht oben (nur Liste und Saldo, keine Zahlungsabwicklung); Auszug als PDF für einen Zeitraum, z. B. für eine Beratung.
+
+## Für wen
+
+Für getrennte Eltern. Wer allein startet, nutzt Plan, Termine, eigene Notizen und Ausgaben auch nur für sich und lädt den anderen Elternteil später mit einem Code ein.
+
+## Was Wechselzeit nicht ist
+
+Keine Rechtsberatung und keine Unterhaltsberechnung. Wechselzeit ist ein Kalender und ein Werkzeug zum Festhalten von Absprachen.
+
+## Preise
+
+- Gratis (für immer): Betreuungsplan und Kalender, Tausch-Anfragen, Termine, Nachrichten (Text), 1 Kind, beide Eltern
+- Familie Pro: 3,99 € im Monat oder 29,99 € im Jahr (im Jahresabo 14 Tage gratis testen). Enthält: alles aus Gratis; mehrere Kinder; Ausgaben mit Belegen und Ausgleich; Auszug als PDF; Fotos in Nachrichten. Einer zahlt, beide haben es.
+- Kauf über Google Play, Preise inkl. USt.; maßgeblich ist der Preis im Store. Das Abo verlängert sich automatisch und ist jederzeit kündbar.
+
+## Daten
+
+Bei Supabase auf Servern in der EU (Frankfurt). Keine Werbung, kein Tracking, keine KI. Die gemeinsamen Daten sehen nur die beiden Eltern der Familie.
+
+## Seiten
+
+- [Startseite](https://wechselzeit.dexware.app/): Funktionen, Preise, häufige Fragen
+- [Preise](https://wechselzeit.dexware.app/#preise)
+- [Häufige Fragen](https://wechselzeit.dexware.app/#fragen)
+- [Google Play](https://play.google.com/store/apps/details?id=com.wechselzeit.app): Android-App
+
+## Rechtliches
+
+- [Impressum](https://wechselzeit.dexware.app/impressum.html)
+- [Datenschutz](https://wechselzeit.dexware.app/datenschutz.html)
+- [AGB](https://wechselzeit.dexware.app/agb.html)
+- [Konto löschen](https://wechselzeit.dexware.app/konto-loeschung.html)
