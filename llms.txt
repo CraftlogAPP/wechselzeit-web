@@ -13,8 +13,8 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 - Kind-Mappe für beide: Arzt, Allergien, Größen, Schule.
 - Ausgaben fürs Kind mit Foto vom Beleg, der andere bestätigt oder lehnt mit Grund ab, offener Ausgleich steht oben (nur Liste und Saldo, keine Zahlungsabwicklung). Gratis bis zu 5 Ausgaben je Kalendermonat und Familie, mit Familie Pro ohne Monatsgrenze; eingetragene Ausgaben bleiben immer sichtbar.
 - Mit Familie Pro: Auszug als PDF für einen Zeitraum, z. B. für eine Beratung.
-- Mit Familie Pro: Kalender-Abo. Jede Person der Familie erzeugt in der App einen persönlichen, geheimen Link und abonniert damit Betreuungsplan und Termine in Google Kalender, Apple Kalender, Outlook oder einem anderen Kalender (nur lesen, jederzeit widerrufbar).
-- Mit Familie Pro: Lesezugang für Bezugspersonen (z. B. Großeltern, neue Partner) per Einladungs-Code. Sie sehen Betreuungsplan und Termine, aber keine Nachrichten, Ausgaben oder Kind-Mappe, und können nichts ändern. Beide Eltern sehen, wer Lesezugang hat, und können ihn jederzeit entfernen.
+- Mit Familie Pro: Kalender-Abo (nur Eltern). Jeder Elternteil erzeugt in der App einen persönlichen, geheimen Link und abonniert damit Betreuungsplan und Termine in Google Kalender, Apple Kalender, Outlook oder einem anderen Kalender (nur lesen, jederzeit widerrufbar).
+- Mit Familie Pro: Lesezugang für Bezugspersonen (z. B. Großeltern, neue Partner) per Einladungs-Code. Sie sehen Betreuungsplan und Termine in der App (kein Kalender-Abo), aber keine Nachrichten, Ausgaben oder Kind-Mappe, und können nichts ändern. Der andere Elternteil wird bei jeder neuen Bezugsperson benachrichtigt; beide Eltern sehen, wer Lesezugang hat, und können ihn jederzeit entfernen.
 
 ## Für wen
 
@@ -27,12 +27,12 @@ Keine Rechtsberatung und keine Unterhaltsberechnung. Wechselzeit ist ein Kalende
 ## Preise
 
 - Gratis (für immer): Betreuungsplan und Kalender, Tausch-Anfragen, Termine, Nachrichten (Text), 1 Kind, beide Eltern, bis zu 5 Ausgaben im Monat
-- Familie Pro: 3,99 € im Monat oder 29,99 € im Jahr (im Jahresabo 14 Tage gratis testen). Enthält: alles aus Gratis; mehrere Kinder; Ausgaben ohne Monatsgrenze, mit Belegen und Ausgleich; Auszug als PDF; Fotos in Nachrichten; Plan und Termine im eigenen Kalender (Kalender-Abo); Lesezugang für Bezugspersonen. Einer zahlt, beide haben es. Endet Familie Pro, wird nichts gelöscht; Kalender-Abo und Lesezugang ruhen.
+- Familie Pro: 3,99 € im Monat oder 29,99 € im Jahr (im Jahresabo 14 Tage gratis testen). Enthält: alles aus Gratis; mehrere Kinder; Ausgaben ohne Monatsgrenze, mit Belegen und Ausgleich; Auszug als PDF; Fotos in Nachrichten; Plan und Termine im eigenen Kalender (Kalender-Abo für Eltern); Lesezugang für Bezugspersonen in der App. Einer zahlt, beide haben es. Endet Familie Pro, wird nichts gelöscht; Kalender-Abo und Lesezugang ruhen.
 - Kauf über Google Play, Preise inkl. USt.; maßgeblich ist der Preis im Store. Das Abo verlängert sich automatisch und ist jederzeit kündbar.
 
 ## Daten
 
-Bei Supabase auf Servern in der EU (Frankfurt). Keine Werbung, kein Tracking, keine KI. Die gemeinsamen Daten sehen nur die beiden Eltern der Familie; Plan und Termine außerdem Bezugspersonen und Kalender-Abos, die mit Familie Pro bewusst selbst eingerichtet werden.
+Bei Supabase auf Servern in der EU (Frankfurt). Keine Werbung, kein Tracking, keine KI. Die gemeinsamen Daten sehen nur die beiden Eltern der Familie; Plan und Termine außerdem Bezugspersonen und die Kalender-Abos der Eltern, die mit Familie Pro bewusst selbst eingerichtet werden.
 
 ## Seiten
 
