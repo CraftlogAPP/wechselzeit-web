@@ -24,8 +24,8 @@ Keine Rechtsberatung und keine Unterhaltsberechnung. Wechselzeit ist ein Kalende
 ## Preise
 
 - Gratis (für immer): Betreuungsplan und Kalender, Tausch-Anfragen, Termine, Nachrichten (Text), 1 Kind, beide Eltern
-- Familie Pro: 3,99 € im Monat oder 29,99 € im Jahr (im Jahresabo 14 Tage gratis testen). Enthält: alles aus Gratis; mehrere Kinder; Ausgaben mit Belegen und Ausgleich; Auszug als PDF; Fotos in Nachrichten. Einer zahlt, beide haben es.
-- Kauf über Google Play, Preise inkl. USt.; maßgeblich ist der Preis im Store. Das Abo verlängert sich automatisch und ist jederzeit kündbar.
+- Familie Pro: 3,99 € im Monat oder 29,99 € im Jahr (im Jahresabo bei Google Play 14 Tage gratis testen). Enthält: alles aus Gratis; mehrere Kinder; Ausgaben mit Belegen und Ausgleich; Auszug als PDF; Fotos in Nachrichten. Einer zahlt, beide haben es.
+- Kauf in der App über Google Play oder im Browser über Paddle (Karte oder PayPal, ohne Testzeit), Preise inkl. USt.; maßgeblich ist der Preis vor dem Kauf. Das Abo verlängert sich automatisch und ist jederzeit kündbar: https://wechselzeit.dexware.app/kuendigen.html
 
 ## Daten
 
