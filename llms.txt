@@ -31,6 +31,11 @@ Keine Rechtsberatung und keine Unterhaltsberechnung. Wechselzeit ist ein Kalende
 
 Bei Supabase auf Servern in der EU (Frankfurt). Keine Werbung, kein Tracking, keine KI. Die gemeinsamen Daten sehen nur die beiden Eltern der Familie.
 
+## Ratgeber
+
+- [Wechselmodell: 7/7, 2-2-3 und 2-2-5-5 erklärt](https://wechselzeit.dexware.app/ratgeber-wechselmodell-modelle.html): Betreuungsplan für getrennte Eltern: Woche/Woche, 2-2-3, 2-2-5-5 und jedes zweite Wochenende im Vergleich – mit Kalender-Vorlage zum Ausdrucken.
+- [Kinderkosten fair teilen nach der Trennung](https://wechselzeit.dexware.app/ratgeber-kinderkosten-teilen.html): Wer zahlt Brille, Klassenfahrt, Verein? So teilen getrennte Eltern Ausgaben fürs Kind fair auf: Regeln, Rechenbeispiel und Liste zum Ausdrucken (DE/AT/CH).
+
 ## Seiten
 
 - [Startseite](https://wechselzeit.dexware.app/): Funktionen, Preise, häufige Fragen
