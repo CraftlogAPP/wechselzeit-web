@@ -93,6 +93,9 @@
   <h3>l) Bezugspersonen und Kalender-Abo (Familie Pro)</h3>
   <p>Was wir für Bezugspersonen mit Lesezugang und für das Kalender-Abo speichern und wer dabei was sieht, steht in den <a href="#4a">Abschnitten 4a</a> und <a href="#4b">4b</a>.</p>
 
+  <h3 id="3m">m) Kündigung über „Verträge hier kündigen“</h3>
+  <p>Kündigst du Familie Pro über das Formular <a href="kuendigen.html">„Verträge hier kündigen“</a>, schickt deine Seite die Angaben erst beim Klick auf „Jetzt kündigen“ an unseren zentralen Dexware-Server (Server-Funktion bei Supabase, Rechenzentrum EU): den gewählten Vertrag, die Art der Kündigung, gegebenenfalls den Kündigungsgrund und das gewünschte Vertragsende, deinen Namen (freiwillig) und deine E-Mail-Adresse. Wir speichern die Kündigung mit Datum und Uhrzeit des Eingangs, schicken dir sofort eine Eingangsbestätigung an die angegebene Adresse und uns selbst eine Kopie an support@dexware.app; danach kündigen wir das Abo beim Verkäufer (Paddle). Damit das Formular nicht für massenhafte Mails missbraucht werden kann, speichern wir aus deiner IP-Adresse nur einen verschlüsselten Prüfwert (nicht die Adresse selbst) und löschen ihn nach einem Tag. Rechtsgrundlage: Art. 6 Abs. 1 lit. c DSGVO (gesetzliche Pflicht zur Kündigungsschaltfläche und Eingangsbestätigung, § 312k BGB) und lit. b DSGVO (Beendigung des Vertrags), für den Prüfwert lit. f DSGVO (Schutz vor Missbrauch). Die Kündigung bewahren wir als Nachweis drei Jahre auf und löschen sie dann automatisch.</p>
+
   <h2 id="4">4. Wer die Daten sieht</h2>
   <p>Eine Familie in Wechselzeit hat höchstens zwei Eltern. <strong>Alles, was du in der Familie einträgst – Plan, Ausnahmen, Anfragen, Kind-Mappe, Termine, Nachrichten, Ausgaben mit Belegen und der Verlauf –, sieht auch der andere Elternteil.</strong> Das ist der Zweck der App. Bitte trage nur ein, was ihr beide sehen sollt. Andere Personen haben keinen Zugriff; die Datenbank erzwingt das mit Zugriffsregeln je Familie. Ausnahmen gibt es nur, wenn ihr sie mit Familie Pro selbst einrichtet: Bezugspersonen mit Lesezugang (<a href="#4a">Abschnitt 4a</a>) und das Kalender-Abo (<a href="#4b">Abschnitt 4b</a>) – beide sehen nur Plan und Termine.</p>
   <p>Wenn du den anderen Elternteil oder das Kind in der App namentlich einträgst, verarbeitest du deren Daten, um die gemeinsame Betreuung zu organisieren.</p>
@@ -151,7 +154,8 @@
   <h2 id="8">8. Auftragsverarbeiter und Empfänger</h2>
   <ul>
     <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher und Server-Funktionen; Datenregion EU/Frankfurt) – speichert Konto, Familie, Plan, Kind-Mappe, Termine, Nachrichten, Ausgaben, Verlauf, Bezugspersonen mit ihren Einladungen, Kalender-Links, die Mitteilungen der letzten 30 Tage sowie Fotos und Belege und liefert das Kalender-Abo aus. Mit dem Anbieter besteht ein Auftragsverarbeitungsvertrag; soweit Daten außerhalb der EU/des EWR verarbeitet werden, auf Grundlage der EU-Standardvertragsklauseln (Art. 46 DSGVO).</li>
-    <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) – Versand der Anmelde-, Bestätigungs- und Passwort-Mails; erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
+    <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) – Versand der Anmelde-, Bestätigungs- und Passwort-Mails, bei Bedarf auch der Eingangsbestätigung einer Kündigung (<a href="#3m">Abschnitt 3 m</a>); erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
+    <li><strong>Resend</strong> (Plus Five Five, Inc., USA) – Versand der Eingangsbestätigung einer Kündigung und der Kopie an uns (<a href="#3m">Abschnitt 3 m</a>); erhält E-Mail-Adresse und Mailinhalt. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln.</li>
     <li><strong>Expo</strong> (650 Industries, Inc., USA) – Weiterleitung der Push-Mitteilungen; erhält die Push-Kennung und den Mitteilungstext. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln.</li>
     <li><strong>Google</strong> – Zustellung der Mitteilungen auf Android über Firebase Cloud Messaging; Anmeldung, falls du „Mit Google anmelden“ nutzt (Google Ireland Ltd.); Abwicklung von Käufen über Google Play.</li>
     <li><strong>Apple</strong> – Zustellung der Mitteilungen auf dem iPhone über den Apple Push Notification Service; Anmeldung, falls du „Mit Apple anmelden“ nutzt (Apple Distribution International Ltd.); Abwicklung von Käufen über den App Store.</li>
@@ -180,14 +184,14 @@
   <p>Vieles kannst du auch direkt in der App selbst erledigen: als Elternteil deinen Kalender-Link jederzeit widerrufen oder neu erstellen, Einladungen zurückziehen und Bezugspersonen entfernen; als Bezugsperson den Lesezugang selbst beenden.</p>
 
   <h2 id="11">11. Diese Webseite</h2>
-  <p>Die Seiten unter wechselzeit.dexware.app liegen bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet der Hoster technisch notwendige Daten (z. B. IP-Adresse, Zeitpunkt) in Server-Protokollen. Die Seiten setzen keine Cookies, binden keine Tracker und keine fremden Schriften oder Skripte ein; die Schriften liegen auf unserem eigenen Webspace. Die gewählte Darstellung (hell/dunkel) merkt sich nur dein Browser.</p>
+  <p>Die Seiten unter wechselzeit.dexware.app liegen bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet der Hoster technisch notwendige Daten (z. B. IP-Adresse, Zeitpunkt) in Server-Protokollen. Die Seiten setzen keine Cookies, binden keine Tracker und keine fremden Schriften oder Skripte ein; nur das Formular „Verträge hier kündigen“ schickt beim Absenden deine Angaben an unseren Server (<a href="#3m">Abschnitt 3 m</a>); die Schriften liegen auf unserem eigenen Webspace. Die gewählte Darstellung (hell/dunkel) merkt sich nur dein Browser.</p>
 
   <h2 id="12">12. Änderungen</h2>
   <p>Wir passen diese Erklärung an, wenn sich die App ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
 
   </main>
   <footer>
-    <nav aria-label="Rechtliches"><a href="datenschutz.html" aria-current="page">Datenschutz</a><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a><a href="konto-loeschung.html">Konto löschen</a><a href="kuendigen.html">Vertrag hier kündigen</a><a href="lizenzen.html">Lizenzen</a></nav>
+    <nav aria-label="Rechtliches"><a href="datenschutz.html" aria-current="page">Datenschutz</a><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a><a href="konto-loeschung.html">Konto löschen</a><a href="kuendigen.html">Verträge hier kündigen</a><a href="lizenzen.html">Lizenzen</a></nav>
     <div class="by">Wechselzeit · von Dexware · Ein Kalender für Eltern, keine Rechtsberatung.</div>
   </footer>
 </div>
