@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Vertrag hier kündigen – Wechselzeit</title>
-  <meta name="description" content="Familie Pro kündigen: im Browser gekauft über Paddle oder hier per Formular, in der App gekauft in den Abo-Einstellungen von Google Play bzw. Apple." />
+  <title>Verträge hier kündigen – Wechselzeit</title>
+  <meta name="description" content="Familie Pro kündigen: Kündigung hier abgeben, ohne Anmeldung. Die Eingangsbestätigung kommt sofort per E-Mail." />
   <meta name="robots" content="all" />
   <meta name="theme-color" content="#F6F1E7" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1A1714" media="(prefers-color-scheme: dark)" />
@@ -18,26 +18,44 @@
   <script>(function(){try{var t=localStorage.getItem('wz-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Wechselzeit" />
-  <meta property="og:title" content="Vertrag hier kündigen – Wechselzeit" />
-  <meta property="og:description" content="Familie Pro kündigen: im Browser gekauft über Paddle oder hier per Formular, in der App gekauft in den Abo-Einstellungen von Google Play bzw. Apple." />
+  <meta property="og:title" content="Verträge hier kündigen – Wechselzeit" />
+  <meta property="og:description" content="Familie Pro kündigen: Kündigung hier abgeben, ohne Anmeldung. Die Eingangsbestätigung kommt sofort per E-Mail." />
   <meta property="og:url" content="https://wechselzeit.dexware.app/kuendigen.html" />
   <meta property="og:image" content="https://wechselzeit.dexware.app/img/icon-512.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wechselzeit.dexware.app/kuendigen.html#webpage","url":"https://wechselzeit.dexware.app/kuendigen.html","name":"Vertrag hier kündigen","description":"Familie Pro kündigen: im Browser gekauft über Paddle oder hier per Formular, in der App gekauft in den Abo-Einstellungen von Google Play bzw. Apple.","inLanguage":"de","isPartOf":{"@type":"WebSite","url":"https://wechselzeit.dexware.app/","name":"Wechselzeit"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wechselzeit","item":"https://wechselzeit.dexware.app/"},{"@type":"ListItem","position":2,"name":"Vertrag hier kündigen","item":"https://wechselzeit.dexware.app/kuendigen.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wechselzeit.dexware.app/kuendigen.html#webpage","url":"https://wechselzeit.dexware.app/kuendigen.html","name":"Verträge hier kündigen","description":"Familie Pro kündigen: Kündigung hier abgeben, ohne Anmeldung. Die Eingangsbestätigung kommt sofort per E-Mail.","inLanguage":"de","isPartOf":{"@type":"WebSite","url":"https://wechselzeit.dexware.app/","name":"Wechselzeit"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wechselzeit","item":"https://wechselzeit.dexware.app/"},{"@type":"ListItem","position":2,"name":"Verträge hier kündigen","item":"https://wechselzeit.dexware.app/kuendigen.html"}]}]}</script>
   <style>
-    .kf { display: grid; gap: 14px; background: var(--surface); border-radius: 18px; padding: 18px; margin: 14px 0 18px; box-shadow: var(--shadow); }
-    .kf label { display: grid; gap: 6px; font-weight: 600; font-size: 15.5px; }
-    .kf input[type="email"], .kf input[type="text"], .kf input[type="date"] { font: inherit; font-weight: 400; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
-    .kf fieldset { border: 0; display: grid; gap: 8px; }
-    .kf legend { font-weight: 600; font-size: 15.5px; margin-bottom: 6px; }
-    .kf .wahl { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
-    .kf .wahl input { margin-top: 5px; }
-    .kf small { font-weight: 400; color: var(--ink-soft); font-size: 14px; }
-    .kf button { justify-self: start; font: inherit; font-weight: 700; background: var(--button); color: var(--on-button); border: 0; border-radius: 14px; padding: 12px 20px; cursor: pointer; }
-    .kf [hidden] { display: none; }
-    #fertig { white-space: pre-wrap; }
+    .kf { display: grid; gap: 18px; background: var(--surface); border-radius: 18px; padding: 20px; margin: 16px 0 18px; box-shadow: var(--shadow); }
+    .kf fieldset { border: 0; display: grid; gap: 8px; min-width: 0; }
+    .kf legend, .kf .feld > label { font-weight: 600; font-size: 16px; margin-bottom: 6px; padding: 0; }
+    .kf .feld { display: grid; gap: 6px; }
+    .kf input[type="email"], .kf input[type="text"], .kf input[type="date"], .kf textarea { font: inherit; font-weight: 400; width: 100%; max-width: 32em; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--ink-faint); background: var(--bg); color: var(--ink); }
+    .kf textarea { min-height: 5.5em; resize: vertical; }
+    .kf input:focus-visible, .kf textarea:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .kf input[aria-invalid="true"], .kf textarea[aria-invalid="true"] { border: 2px solid #B3261E; }
+    .kf .wahl { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 16.5px; cursor: pointer; }
+    .kf .wahl input { margin-top: 6px; width: 18px; height: 18px; flex: none; accent-color: var(--ink); }
+    .kf .unter { margin: 2px 0 0 28px; }
+    .kf small, .kf .hilfe { font-weight: 400; color: var(--ink-soft); font-size: 14.5px; }
+    .kf .fehler { color: #B3261E; font-size: 15px; font-weight: 600; }
+    :root[data-theme='dark'] .kf .fehler { color: #F2B8B5; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .kf .fehler { color: #F2B8B5; } }
+    .kf .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .knopf { justify-self: start; font: inherit; font-weight: 700; font-size: 17px; background: var(--button); color: var(--on-button); border: 0; border-radius: 14px; padding: 13px 24px; cursor: pointer; }
+    a.knopf { display: inline-block; text-decoration: none; }
+    .knopf[disabled] { opacity: .6; cursor: progress; }
+    .knopf.leise { background: var(--sunk); color: var(--ink); font-size: 15.5px; padding: 10px 16px; }
+    [hidden] { display: none !important; }
+    .ergebnis { background: var(--surface); border-radius: 18px; padding: 20px; margin: 16px 0 18px; box-shadow: var(--shadow); }
+    .ergebnis h2 { margin-top: 0; }
+    .ergebnis dl { display: grid; grid-template-columns: minmax(9em, max-content) 1fr; gap: 6px 16px; margin: 12px 0; font-size: 16px; }
+    .ergebnis dt { color: var(--ink-soft); }
+    .ergebnis dd { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .ergebnis .knoepfe { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 6px; }
+    @media (max-width: 520px) { .ergebnis dl { grid-template-columns: 1fr; gap: 2px; } .ergebnis dd { margin-bottom: 8px; } }
+    @media print { header.top, footer, .knoepfe, .skip, noscript { display: none !important; } .ergebnis { box-shadow: none; padding: 0; } body { background: #fff; color: #000; } }
   </style>
 </head>
 <body>
@@ -46,79 +64,271 @@
   <header class="top"><a class="brand" href="./"><img src="img/icon-192.png" alt="" width="38" height="38" />Wechselzeit</a><nav aria-label="Hauptnavigation"><a href="./">Start</a><button class="theme-btn" type="button" id="themeBtn" aria-label="Hell oder dunkel umschalten">◐</button></nav></header>
   <main class="doc" id="inhalt">
 
-  <h1>Vertrag hier kündigen</h1>
-  <p class="stand">Familie Pro kündigen – jederzeit zum Ende der laufenden Abrechnungsperiode. Bis dahin bleibt Pro für eure Familie aktiv.</p>
+  <h1 id="titel" tabindex="-1">Verträge hier kündigen</h1>
 
-  <h2>Im Browser gekauft (Paddle)</h2>
-  <p>Am schnellsten über den Link in der Kaufbestätigung von Paddle oder auf <a href="https://paddle.net" rel="noopener">paddle.net</a> (mit der E-Mail-Adresse, mit der du gekauft hast). Oder hier mit dem Formular – die Kündigung geht dann per E-Mail an uns, und wir bestätigen dir den Eingang.</p>
+  <noscript><p class="note">Dieses Formular braucht JavaScript. Ohne JavaScript schick deine Kündigung bitte formlos an <a href="mailto:support@dexware.app">support@dexware.app</a>.</p></noscript>
 
-  <form class="kf" id="kf" novalidate>
-    <label>E-Mail-Adresse, mit der du Familie Pro gekauft hast
-      <input type="email" id="kfMail" autocomplete="email" required />
-    </label>
-    <label>Dein Name <small>(freiwillig)</small>
-      <input type="text" id="kfName" autocomplete="name" />
-    </label>
-    <fieldset>
-      <legend>Art der Kündigung</legend>
-      <label class="wahl"><input type="radio" name="art" value="ordentlich" checked /> <span>Ordentlich, zum Ende der laufenden Abrechnungsperiode</span></label>
-      <label class="wahl"><input type="radio" name="art" value="ausserordentlich" /> <span>Außerordentlich, aus wichtigem Grund</span></label>
-      <label id="kfGrundBox" hidden>Grund
-        <input type="text" id="kfGrund" />
-      </label>
+  <form class="kf" id="kf" novalidate aria-describedby="kfPflicht">
+    <p class="hilfe" id="kfPflicht">Pflichtangaben sind mit * markiert.</p>
+
+    <fieldset id="fsVertrag">
+      <legend>Vertrag *</legend>
+      <label class="wahl"><input type="radio" name="vertrag" value="familie_pro_jahr" /> <span>Familie Pro – Jahresabo, im Browser gekauft</span></label>
+      <label class="wahl"><input type="radio" name="vertrag" value="familie_pro_monat" /> <span>Familie Pro – Monatsabo, im Browser gekauft</span></label>
+      <label class="wahl"><input type="radio" name="vertrag" value="familie_pro" checked /> <span>Familie Pro, im Browser gekauft – Laufzeit weiß ich nicht</span></label>
     </fieldset>
-    <label>Gewünschter Zeitpunkt <small>(leer = so bald wie möglich)</small>
-      <input type="date" id="kfDatum" />
-    </label>
-    <p class="hint" id="kfFehler" role="alert" hidden>Bitte gib die E-Mail-Adresse an, mit der du gekauft hast.</p>
-    <button type="submit">Jetzt kündigen</button>
-    <p class="note" id="fertig" hidden></p>
+
+    <fieldset id="fsArt">
+      <legend>Art der Kündigung *</legend>
+      <label class="wahl"><input type="radio" name="art" value="ordentlich" checked /> <span>Ordentliche Kündigung</span></label>
+      <label class="wahl"><input type="radio" name="art" value="ausserordentlich" /> <span>Außerordentliche Kündigung aus wichtigem Grund</span></label>
+      <div class="feld unter" id="kfGrundBox" hidden>
+        <label for="kfGrund">Kündigungsgrund</label>
+        <textarea id="kfGrund" name="grund" maxlength="500" aria-describedby="kfGrundFehler"></textarea>
+        <p class="fehler" id="kfGrundFehler" hidden>Bitte höchstens 500 Zeichen und ohne Links oder Webadressen.</p>
+      </div>
+    </fieldset>
+
+    <fieldset id="fsEnde">
+      <legend>Zeitpunkt, zu dem der Vertrag enden soll *</legend>
+      <label class="wahl"><input type="radio" name="wann" value="frueh" checked /> <span>Zum frühestmöglichen Zeitpunkt</span></label>
+      <label class="wahl"><input type="radio" name="wann" value="datum" /> <span>Zu einem bestimmten Datum</span></label>
+      <div class="feld unter" id="kfDatumBox" hidden>
+        <label for="kfDatum">Datum</label>
+        <input type="date" id="kfDatum" name="ende" aria-describedby="kfDatumFehler" />
+        <p class="fehler" id="kfDatumFehler" hidden>Bitte ein Datum ab heute angeben (höchstens drei Jahre im Voraus).</p>
+      </div>
+    </fieldset>
+
+    <div class="feld">
+      <label for="kfName">Vor- und Nachname <small>(freiwillig)</small></label>
+      <input type="text" id="kfName" name="name" autocomplete="name" maxlength="100" aria-describedby="kfNameFehler" />
+      <p class="fehler" id="kfNameFehler" hidden>Bitte nur deinen Namen eintragen (ohne Links, ohne E-Mail-Adresse).</p>
+    </div>
+
+    <div class="feld">
+      <label for="kfMail">E-Mail-Adresse, mit der du gekauft hast *</label>
+      <input type="email" id="kfMail" name="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="kfMailHilfe kfMailFehler" />
+      <p class="hilfe" id="kfMailHilfe">An diese Adresse schicken wir sofort die Eingangsbestätigung deiner Kündigung.</p>
+      <p class="fehler" id="kfMailFehler" hidden>Bitte eine gültige E-Mail-Adresse angeben.</p>
+    </div>
+
+    <div class="hp" aria-hidden="true"><label for="kfWeb">Bitte leer lassen</label><input type="text" id="kfWeb" name="webseite" tabindex="-1" autocomplete="off" /></div>
+
+    <button class="knopf" type="submit" id="kfKnopf">Jetzt kündigen</button>
+    <p id="kfStatus" class="fehler" role="alert" hidden></p>
   </form>
-  <p>Öffnet sich kein E-Mail-Programm, schreib uns formlos an <a href="mailto:support@dexware.app?subject=K%C3%BCndigung%20Familie%20Pro">support@dexware.app</a> – mit der E-Mail-Adresse, mit der du gekauft hast.</p>
 
-  <h2>In der App gekauft (Google Play bzw. Apple)</h2>
-  <p>Ein Abo aus der App kündigst du in den Abo-Einstellungen des Stores – das können wir nicht für dich erledigen:</p>
-  <ul>
-    <li><strong>Android:</strong> Google Play → <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Zahlungen &amp; Abos → Abos</a> → Wechselzeit → Kündigen.</li>
-    <li><strong>iPhone:</strong> Einstellungen → dein Name → Abonnements → Wechselzeit → Abo kündigen.</li>
-  </ul>
+  <section class="ergebnis" id="ergebnis" aria-labelledby="ergTitel" hidden>
+    <h2 id="ergTitel" tabindex="-1">Deine Kündigung ist eingegangen</h2>
+    <p id="ergAbgabe"></p>
+    <dl id="ergInhalt"></dl>
+    <p id="ergMail"></p>
+    <div class="knoepfe">
+      <button class="knopf leise" type="button" id="ergDrucken">Drucken oder als PDF speichern</button>
+      <button class="knopf leise" type="button" id="ergDatei">Als Textdatei speichern</button>
+    </div>
+    <h3>Wie geht es weiter?</h3>
+    <p>Wir kündigen dein Abo bei Paddle, unserem Vertriebspartner und Verkäufer im Browser. Paddle schickt dir dazu eine eigene Bestätigung mit dem genauen Enddatum. Bis dahin bleibt Familie Pro aktiv; danach nutzt ihr Wechselzeit mit der Gratis-Version weiter, es wird nichts gelöscht.</p>
+    <p>Hast du Familie Pro in der App über Google Play oder Apple gekauft? Ein solches Abo kündigst du in den Abo-Einstellungen des Stores (Google Play: Zahlungen &amp; Abos → Abos; iPhone: Einstellungen → dein Name → Abonnements). Fragen: <a href="mailto:support@dexware.app">support@dexware.app</a>.</p>
+  </section>
 
-  <div class="note">
-    <p><strong>Gut zu wissen:</strong> Das Löschen der App oder des Kontos beendet ein Abo nicht. Nach der Kündigung wird nichts gelöscht – ihr nutzt Wechselzeit danach mit der Gratis-Version weiter. Mehr in den <a href="agb.html">AGB</a> (Abschnitt 5 und 6).</p>
-  </div>
+  <section class="ergebnis" id="ausweich" aria-labelledby="ausTitel" hidden>
+    <h2 id="ausTitel" tabindex="-1">Bitte schick deine Kündigung per E-Mail</h2>
+    <p id="ausGrund">Wir konnten deine Kündigung gerade nicht entgegennehmen.</p>
+    <p>Mit dem Knopf öffnet sich dein E-Mail-Programm mit dem fertigen Text an <a href="mailto:support@dexware.app">support@dexware.app</a>. Öffnet sich keins, kopiere den Text unten in eine E-Mail an diese Adresse.</p>
+    <div class="knoepfe">
+      <a class="knopf" id="ausMail" href="mailto:support@dexware.app">E-Mail mit der Kündigung öffnen</a>
+      <button class="knopf leise" type="button" id="ausDatei">Als Textdatei speichern</button>
+      <button class="knopf leise" type="button" id="ausZurueck">Zurück zum Formular</button>
+    </div>
+    <dl id="ausInhalt"></dl>
+  </section>
 
   </main>
   <footer>
-    <nav aria-label="Rechtliches"><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a><a href="konto-loeschung.html">Konto löschen</a><a href="kuendigen.html" aria-current="page">Vertrag hier kündigen</a><a href="lizenzen.html">Lizenzen</a></nav>
+    <nav aria-label="Rechtliches"><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="impressum.html">Impressum</a><a href="konto-loeschung.html">Konto löschen</a><a href="kuendigen.html" aria-current="page">Verträge hier kündigen</a><a href="lizenzen.html">Lizenzen</a></nav>
     <div class="by">Wechselzeit · von Dexware · Ein Kalender für Eltern, keine Rechtsberatung.</div>
   </footer>
 </div>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement;var cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=cur==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('wz-theme',n);}catch(e){}});})();</script>
-<script>(function(){
-  var f = document.getElementById('kf'); if (!f) return;
-  var box = document.getElementById('kfGrundBox');
-  f.addEventListener('change', function () { box.hidden = !f.querySelector('input[value="ausserordentlich"]').checked; });
+<script>(function () {
+  // Kündigung nach § 312k BGB: Erklärung geht an den Dexware-Server, der sie ablegt und sofort die Eingangsbestätigung
+  // per E-Mail schickt. Fällt der Server aus, bietet die Seite den Weg per E-Mail an (nichts geht verloren).
+  var ZIEL = 'https://jsrfxentjqfmpusaubyw.supabase.co/functions/v1/vertrag-kuendigen';
+  try {
+    var q = new URLSearchParams(location.search).get('ziel');
+    if (q && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) ZIEL = q; // nur zum lokalen Testen
+  } catch (e) {}
+  var START = Date.now();
+  var VERTRAG = {
+    familie_pro_jahr: 'Wechselzeit Familie Pro – Jahresabo, im Browser gekauft',
+    familie_pro_monat: 'Wechselzeit Familie Pro – Monatsabo, im Browser gekauft',
+    familie_pro: 'Wechselzeit Familie Pro, im Browser gekauft (Laufzeit nicht angegeben)'
+  };
+  var LINK = /(https?:|www\.|:\/\/|\b[a-z0-9-]+\.(com|net|org|info|biz|ru|cn|xyz|top|io|link|click|online|site|shop|app)\b)/i;
+  var ADRESSE = /^[^@\s<>",;()\[\]\\]{1,64}@[^@\s<>",;()\[\]\\]+\.[^@\s<>",;()\[\]\\.]{2,}$/;
+  var $ = function (id) { return document.getElementById(id); };
+  var f = $('kf'), knopf = $('kfKnopf'), status = $('kfStatus');
+  if (!f) return;
+
+  function heute(plusJahre) {
+    var d = new Date();
+    var t = new Date(d.getFullYear() + (plusJahre || 0), d.getMonth(), d.getDate());
+    return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+  }
+  $('kfDatum').min = heute(0);
+  $('kfDatum').max = heute(3);
+
+  function wert(name) { var x = f.querySelector('input[name="' + name + '"]:checked'); return x ? x.value : ''; }
+  function sichtbar() {
+    $('kfGrundBox').hidden = wert('art') !== 'ausserordentlich';
+    $('kfDatumBox').hidden = wert('wann') !== 'datum';
+  }
+  f.addEventListener('change', sichtbar);
+  sichtbar();
+
+  function markiere(feld, fehlerId, falsch) {
+    feld.setAttribute('aria-invalid', falsch ? 'true' : 'false');
+    $(fehlerId).hidden = !falsch;
+    return falsch;
+  }
+
+  function angaben() {
+    var art = wert('art');
+    var ende = wert('wann') === 'datum' ? $('kfDatum').value : '';
+    return {
+      app: 'wechselzeit',
+      vertrag: wert('vertrag'),
+      email: $('kfMail').value.trim(),
+      name: $('kfName').value.trim(),
+      art: art,
+      grund: art === 'ausserordentlich' ? $('kfGrund').value.trim() : '',
+      ende: ende || null,
+      hp: $('kfWeb').value
+    };
+  }
+
+  function pruefe(a) {
+    var erstes = null;
+    var merk = function (feld, fehlerId, falsch) { if (markiere(feld, fehlerId, falsch) && !erstes) erstes = feld; };
+    merk($('kfMail'), 'kfMailFehler', !ADRESSE.test(a.email) || a.email.length > 254);
+    merk($('kfName'), 'kfNameFehler', a.name.length > 100 || LINK.test(a.name) || /[@<>]/.test(a.name));
+    merk($('kfGrund'), 'kfGrundFehler', a.art === 'ausserordentlich' && (a.grund.length > 500 || LINK.test(a.grund) || /[<>]/.test(a.grund)));
+    var d = wert('wann') === 'datum' ? $('kfDatum').value : '';
+    merk($('kfDatum'), 'kfDatumFehler', wert('wann') === 'datum' && (!/^\d{4}-\d{2}-\d{2}$/.test(d) || d < heute(0) || d > heute(3)));
+    return erstes;
+  }
+
+  function datumDe(iso) { return iso.split('-').reverse().join('.'); }
+  function zeitDe(d) {
+    try {
+      return d.toLocaleString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' }).replace(', ', ' um ') + ' Uhr';
+    } catch (e) { return d.toString(); }
+  }
+  function inhaltLokal(a) {
+    var z = [['Erklärung', 'Hiermit kündige ich den folgenden Vertrag.'], ['Vertrag', VERTRAG[a.vertrag] || a.vertrag],
+      ['Art der Kündigung', a.art === 'ordentlich' ? 'ordentliche Kündigung' : 'außerordentliche Kündigung (aus wichtigem Grund)']];
+    if (a.art === 'ausserordentlich') z.push(['Kündigungsgrund', a.grund || '(nicht angegeben)']);
+    z.push(['Vertragsende gewünscht', a.ende ? 'zum ' + datumDe(a.ende) : (a.art === 'ordentlich' ? 'zum frühestmöglichen Zeitpunkt (Ende der laufenden Abrechnungsperiode)' : 'zum frühestmöglichen Zeitpunkt')]);
+    if (a.name) z.push(['Name', a.name]);
+    z.push(['E-Mail-Adresse', a.email]);
+    return z;
+  }
+  function fuelle(dl, zeilen) {
+    dl.textContent = '';
+    zeilen.forEach(function (z) {
+      var dt = document.createElement('dt'); dt.textContent = z[0];
+      var dd = document.createElement('dd'); dd.textContent = z[1];
+      dl.appendChild(dt); dl.appendChild(dd);
+    });
+  }
+  function alsText(titel, kopf, zeilen) {
+    return titel + '\n\n' + kopf.join('\n') + '\n\n' + zeilen.map(function (z) { return z[0] + ': ' + z[1]; }).join('\n') + '\n';
+  }
+  function speichere(name, text) {
+    var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  }
+
+  var letzterText = '';
+  function zeigeErgebnis(j, abgabe) {
+    var kopf = [
+      'Abgegeben durch Betätigen der Schaltfläche „Jetzt kündigen“ auf ' + j.seite + ' am ' + zeitDe(abgabe) + ' (Uhrzeit deines Geräts).',
+      'Eingang bei Dexware: ' + j.eingangText + '.',
+      'Vorgangsnummer: ' + j.vorgang + '.'
+    ];
+    $('ergAbgabe').textContent = kopf.join(' ');
+    fuelle($('ergInhalt'), j.inhalt);
+    var mail = (j.inhalt.filter(function (z) { return z[0] === 'E-Mail-Adresse'; })[0] || [0, ''])[1];
+    var m = {
+      gesendet: 'Die Eingangsbestätigung ist per E-Mail an ' + mail + ' unterwegs. Bitte sieh auch im Spam-Ordner nach.',
+      warteschlange: 'Die Bestätigungs-E-Mail an ' + mail + ' kommt verzögert (spätestens morgen). Deine Kündigung ist trotzdem eingegangen – bitte speichere diese Seite.',
+      gedrosselt: 'An ' + mail + ' haben wir heute schon Bestätigungen geschickt; deshalb kommt keine weitere E-Mail. Deine Kündigung ist trotzdem eingegangen – bitte speichere diese Seite.'
+    }[j.mail] || 'Die Bestätigungs-E-Mail an ' + mail + ' konnte nicht zugestellt werden. Deine Kündigung ist trotzdem eingegangen – bitte speichere oder drucke diese Seite. Fragen: support@dexware.app.';
+    $('ergMail').textContent = m;
+    letzterText = alsText('Kündigung – Wechselzeit Familie Pro', kopf, j.inhalt);
+    f.hidden = true; $('ausweich').hidden = true; $('ergebnis').hidden = false;
+    $('ergTitel').focus();
+    window.scrollTo(0, 0);
+  }
+
+  function zeigeAusweich(grund, a, abgabe) {
+    var zeilen = inhaltLokal(a);
+    var kopf = ['Abgegeben am ' + zeitDe(abgabe) + ' (Uhrzeit meines Geräts) über die Schaltfläche „Jetzt kündigen“ auf https://wechselzeit.dexware.app/kuendigen.html.'];
+    $('ausGrund').textContent = grund;
+    fuelle($('ausInhalt'), zeilen);
+    letzterText = alsText('Kündigung – Wechselzeit Familie Pro', kopf, zeilen);
+    var body = letzterText + '\nBitte bestätigt mir den Eingang der Kündigung per E-Mail.';
+    $('ausMail').href = 'mailto:support@dexware.app?subject=' + encodeURIComponent('Kündigung Wechselzeit Familie Pro') + '&body=' + encodeURIComponent(body);
+    f.hidden = true; $('ergebnis').hidden = true; $('ausweich').hidden = false;
+    $('ausTitel').focus();
+  }
+
+  $('ergDrucken').addEventListener('click', function () { window.print(); });
+  $('ergDatei').addEventListener('click', function () { speichere('kuendigung-wechselzeit.txt', letzterText); });
+  $('ausDatei').addEventListener('click', function () { speichere('kuendigung-wechselzeit.txt', letzterText); });
+  $('ausZurueck').addEventListener('click', function () { $('ausweich').hidden = true; f.hidden = false; knopf.focus(); });
+
+  var laeuft = false;
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var mail = document.getElementById('kfMail').value.trim();
-    var fehler = document.getElementById('kfFehler');
-    fehler.hidden = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail);
-    if (!fehler.hidden) return;
-    var name = document.getElementById('kfName').value.trim();
-    var ausser = f.querySelector('input[value="ausserordentlich"]').checked;
-    var grund = document.getElementById('kfGrund').value.trim();
-    var datum = document.getElementById('kfDatum').value;
-    var jetzt = new Date().toLocaleString('de-AT', { dateStyle: 'long', timeStyle: 'short' });
-    var text = 'Hiermit kündige ich mein Abo „Familie Pro“ von Wechselzeit.\n\n'
-      + 'E-Mail-Adresse beim Kauf: ' + mail + '\n'
-      + (name ? 'Name: ' + name + '\n' : '')
-      + 'Art: ' + (ausser ? 'außerordentlich' + (grund ? ' – Grund: ' + grund : '') : 'ordentlich, zum Ende der laufenden Abrechnungsperiode') + '\n'
-      + 'Zeitpunkt: ' + (datum ? datum.split('-').reverse().join('.') : 'so bald wie möglich') + '\n'
-      + 'Erklärt am: ' + jetzt + '\n\nBitte bestätigt mir den Eingang der Kündigung per E-Mail.';
-    var fertig = document.getElementById('fertig');
-    fertig.textContent = 'Deine Kündigung (bitte im E-Mail-Programm abschicken; du kannst diese Seite auch speichern oder drucken):\n\n' + text;
-    fertig.hidden = false;
-    location.href = 'mailto:support@dexware.app?subject=' + encodeURIComponent('Kündigung Familie Pro') + '&body=' + encodeURIComponent(text);
+    if (laeuft) return;
+    status.hidden = true;
+    var a = angaben();
+    var erstes = pruefe(a);
+    if (erstes) { erstes.focus(); return; }
+    var abgabe = new Date();
+    laeuft = true; knopf.disabled = true; knopf.textContent = 'Wird gesendet …';
+    var warte = Math.max(0, 1600 - (Date.now() - START));
+    setTimeout(function () {
+      a.dauer = Date.now() - START;
+      var fertig = function () { laeuft = false; knopf.disabled = false; knopf.textContent = 'Jetzt kündigen'; };
+      var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+      var uhr = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+      fetch(ZIEL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(a), signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { s: r.status, j: j }; }); })
+        .then(function (x) {
+          clearTimeout(uhr); fertig();
+          if (x.s === 200 && x.j && x.j.ok) return zeigeErgebnis(x.j, abgabe);
+          if (x.s === 400 && x.j && x.j.error === 'angaben') {
+            var fe = x.j.felder || [];
+            if (fe.indexOf('email') >= 0) markiere($('kfMail'), 'kfMailFehler', true);
+            if (fe.indexOf('name') >= 0) markiere($('kfName'), 'kfNameFehler', true);
+            if (fe.indexOf('grund') >= 0) markiere($('kfGrund'), 'kfGrundFehler', true);
+            if (fe.indexOf('ende') >= 0) markiere($('kfDatum'), 'kfDatumFehler', true);
+            status.textContent = 'Bitte prüfe die markierten Angaben.'; status.hidden = false;
+            var erst = f.querySelector('[aria-invalid="true"]'); if (erst) erst.focus();
+            return;
+          }
+          if (x.s === 429) return zeigeAusweich('Von deinem Internetanschluss kamen in der letzten Stunde schon mehrere Kündigungen. Bitte versuch es später noch einmal – oder schick sie gleich per E-Mail.', a, abgabe);
+          zeigeAusweich('Wir konnten deine Kündigung gerade nicht entgegennehmen (Fehler ' + x.s + ').', a, abgabe);
+        })
+        .catch(function () { clearTimeout(uhr); fertig(); zeigeAusweich('Wir konnten deine Kündigung gerade nicht entgegennehmen (keine Verbindung).', a, abgabe); });
+    }, warte);
   });
 })();</script>
 </body>
