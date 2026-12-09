@@ -230,7 +230,7 @@
     var z = [['Erklärung', 'Hiermit kündige ich den folgenden Vertrag.'], ['Vertrag', VERTRAG[a.vertrag] || a.vertrag],
       ['Art der Kündigung', a.art === 'ordentlich' ? 'ordentliche Kündigung' : 'außerordentliche Kündigung (aus wichtigem Grund)']];
     if (a.art === 'ausserordentlich') z.push(['Kündigungsgrund', a.grund || '(nicht angegeben)']);
-    z.push(['Vertragsende gewünscht', a.ende ? 'zum ' + datumDe(a.ende) : (a.art === 'ordentlich' ? 'zum frühestmöglichen Zeitpunkt (Ende der laufenden Abrechnungsperiode; Jahresabo nach dem ersten Jahr: mit einer Frist von einem Monat)' : 'zum frühestmöglichen Zeitpunkt')]);
+    z.push(['Vertragsende gewünscht', a.ende ? 'zum ' + datumDe(a.ende) : (a.art === 'ordentlich' ? 'zum frühestmöglichen Zeitpunkt (Ende der laufenden Abrechnungsperiode)' : 'zum frühestmöglichen Zeitpunkt')]);
     if (a.name) z.push(['Name', a.name]);
     z.push(['E-Mail-Adresse', a.email]);
     return z;
