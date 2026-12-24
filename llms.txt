@@ -15,6 +15,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 - Mit Familie Pro: Auszug als PDF für einen Zeitraum, z. B. für eine Beratung.
 - Mit Familie Pro: Kalender-Abo (nur Eltern). Jeder Elternteil erzeugt in der App einen persönlichen, geheimen Link und abonniert damit Betreuungsplan und Termine in Google Kalender, Apple Kalender, Outlook oder einem anderen Kalender (nur lesen, jederzeit widerrufbar).
 - Mit Familie Pro: Lesezugang für Bezugspersonen (z. B. Großeltern, neue Partner) per Einladungs-Code. Sie sehen Betreuungsplan und Termine in der App (kein Kalender-Abo), aber keine Nachrichten, Ausgaben oder Kind-Mappe, und können nichts ändern. Der andere Elternteil wird bei jeder neuen Bezugsperson benachrichtigt; beide Eltern sehen, wer Lesezugang hat, und können ihn jederzeit entfernen.
+- In 14 Sprachen (App-Version 1.0.21): Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder Elternteil stellt sie an seinem Handy unter „Mehr“ → „Einstellungen“ → „Sprache“ ein. Nachrichten und eigene Einträge übersetzt die App nicht.
 
 ## Für wen
 
