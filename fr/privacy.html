@@ -78,12 +78,13 @@
 
   <h3>e) Messages</h3>
   <p>Texte, sujet facultatif, avec Famille Pro jusqu’à 4 photos par message, date et heure selon le serveur et confirmation de lecture (« lu le »). Une fois envoyés, les messages ne peuvent volontairement plus être modifiés ni supprimés – pas même par nous en fonctionnement normal. C’est une fonction essentielle de l’application, afin que ce qui a été convenu reste traçable. Exception : retrait sur demande au titre du RGPD (<a href="#10">point 10</a>). Base juridique : art. 6, par. 1, point b), du RGPD.</p>
+  <p><strong>Heure selon le téléphone :</strong> Ce que vous écrivez sans réseau nous parvient plus tard. C’est pourquoi, à partir de la version 1.0.23 de l’application, nous enregistrons aussi, pour chaque message, l’heure affichée par votre téléphone lorsque vous appuyez sur « Envoyer ». Si cette heure est dans le futur ou antérieure à la création de votre famille, nous ne l’enregistrons pas. Si elle s’écarte de plus de 10 minutes de l’heure selon le serveur, le message porte la mention « Saisi le … selon le téléphone », également dans le relevé PDF. Les deux parents la voient dès qu’ils ont cette version de l’application. Nous ne pouvons pas vérifier si l’heure est juste, car l’horloge du téléphone peut être déréglée. Après l’envoi, elle ne peut plus être modifiée. Elle reste enregistrée aussi longtemps que le message (<a href="#9">point 9</a>). Base juridique : art. 6, par. 1, point b), du RGPD.</p>
   <div class="note">
     <p><strong>La santé dans les messages :</strong> si vous choisissez le sujet « Santé » ou si vous évoquez des maladies, des traitements ou des médicaments de votre enfant, les messages et les photos peuvent constituer des données concernant la santé – une catégorie particulière de données à caractère personnel (art. 9 du RGPD). Ces informations sont facultatives ; elles n’existent que parce que vous les écrivez et les envoyez délibérément (art. 9, par. 2, point a), du RGPD), afin que les deux parents soient informés. Nous ne les traitons que pour remettre le message à l’autre parent et l’enregistrer dans l’historique ; seuls les parents de la famille peuvent les voir, pas les proches. Avec le sujet « Santé », l’écran verrouillé affiche seulement « Nouveau message », sans le sujet. Veuillez n’écrire que ce que l’autre parent doit vraiment savoir.</p>
   </div>
 
   <h3>f) Dépenses</h3>
-  <p>Description, montant, qui a payé, répartition, enfant, photo du justificatif, statut (en attente, confirmée, refusée avec motif, réglée) ainsi que qui a pris la décision et quand. Si vous supprimez une dépense, elle reste enregistrée et figure dans le relevé PDF avec la mention « (supprimée) ». Base juridique : art. 6, par. 1, point b), du RGPD.</p>
+  <p>Description, montant, qui a payé, répartition, enfant, photo du justificatif, statut (en attente, confirmée, refusée avec motif, réglée) ainsi que qui a pris la décision et quand. Si vous supprimez une dépense, elle reste enregistrée et figure dans le relevé PDF avec la mention « (supprimée) ». À partir de la version 1.0.23 de l’application, nous enregistrons aussi, pour chaque dépense, l’heure selon le téléphone lorsque vous appuyez sur « Enregistrer » (voir lettre e). Elle reste enregistrée aussi longtemps que la dépense, même si vous supprimez celle-ci. Base juridique : art. 6, par. 1, point b), du RGPD.</p>
   <p>Sans Famille Pro, vous pouvez saisir jusqu’à 5 dépenses par mois civil et par famille (les deux parents ensemble) ; avec Famille Pro, sans limite mensuelle. Pour appliquer cette limite, notre serveur compte les entrées existantes du mois ; aucune donnée supplémentaire n’est créée à cette occasion.</p>
 
   <h3>g) Historique</h3>
@@ -191,7 +192,18 @@
     <li><strong>si vous êtes un proche</strong>, votre accès en lecture prend fin ; les données de la famille n’en sont pas affectées ;</li>
     <li><strong>si vous étiez la seule personne dans la famille</strong> (les proches ne sont pas comptés), toute la famille est supprimée avec toutes ses données, y compris les photos et les justificatifs, de même que tous les accès en lecture des proches, les invitations et les liens de calendrier de la famille. Les comptes des proches subsistent jusqu’à ce qu’ils les suppriment eux-mêmes.</li>
   </ul>
-  <p>Si vous supprimez un enfant, un rendez-vous ou une exception au planning, l’application masque l’entrée. Elle reste enregistrée sur notre serveur, y compris les informations de la fiche enfant, jusqu’à la suppression de toute la famille. Sur demande, nous effaçons ces informations plus tôt : écrivez-nous à <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. Le nom de l’enfant, le titre et la date du rendez-vous et la date de l’exception restent dans l’historique.</p>
+  <p>Si vous supprimez un enfant, un rendez-vous ou une exception au planning, l’application masque aussitôt l’entrée. Au bout de 30 jours, nous effaçons de notre base de données :</p>
+  <ul>
+    <li>les rendez-vous et les exceptions supprimés ;</li>
+    <li>pour un enfant, toutes les informations de la fiche enfant et la date de naissance.</li>
+  </ul>
+  <p>Restent enregistrés jusqu’à la suppression de toute la famille :</p>
+  <ul>
+    <li>le nom et la couleur de l’enfant, car le planning et les dépenses y renvoient ;</li>
+    <li>les rendez-vous de l’enfant que vous n’avez pas supprimés un par un ;</li>
+    <li>les demandes d’échange avec le motif, la réponse et, s’il est indiqué, le lieu du relais ;</li>
+    <li>l’historique : qui a ajouté, modifié ou supprimé quoi et quand, avec le nom de l’enfant, le titre et l’heure du rendez-vous, la période et le type de l’exception et le parent chez qui l’enfant se trouve ces jours-là. Pour la fiche enfant, il indique seulement quelle information a été modifiée, par exemple « Allergies », mais pas son contenu.</li>
+  </ul>
   <p>Si un proche est retiré ou met fin lui-même à son accès en lecture, celui-ci cesse immédiatement. Nous supprimons automatiquement les liens de calendrier révoqués ainsi que les invitations utilisées, expirées ou retirées 30 jours plus tard, et les tentatives échouées avec des codes d’invitation après un jour. Les entrées de l’historique (« … peut maintenant consulter le planning et les rendez-vous » ou « … n’a plus d’accès en lecture », chacune avec le nom attribué par les parents) sont conservées comme le reste de l’historique.</p>
   <p>Les justificatifs d’achat sont conservés par les stores, Paddle et RevenueCat selon leurs propres délais. Les obligations légales de conservation ne sont pas affectées. Pour en savoir plus : <a href="/fr/delete-account.html">Supprimer le compte et les données</a>.</p>
 

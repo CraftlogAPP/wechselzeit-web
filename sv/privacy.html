@@ -78,12 +78,13 @@
 
   <h3>e) Meddelanden</h3>
   <p>Text, valfritt ämne, med Familj Pro upp till 4 foton per meddelande, tidpunkten enligt servern och läsbekräftelsen (”läst”). Meddelanden kan avsiktligt inte ändras eller raderas när de väl har skickats – inte heller av oss i normal drift. Det är en kärnfunktion i appen, så att det går att följa vad ni har kommit överens om. Undantag: borttagning på begäran enligt GDPR (<a href="#10">avsnitt 10</a>). Rättslig grund: art. 6.1 b GDPR.</p>
+  <p><strong>Tid enligt telefonen:</strong> Det du skriver utan nät kommer fram till oss senare. Från appversion 1.0.23 sparar vi därför för varje meddelande även den tid som din telefon visar när du trycker på ”Skicka”. Ligger tiden i framtiden eller före det att er familj skapades sparar vi den inte. Avviker den mer än 10 minuter från tidpunkten enligt servern står det ”Enligt telefonen registrerat …” vid meddelandet, även i PDF-utdraget. Det ser båda föräldrarna så snart de har den här appversionen. Vi kan inte kontrollera om tiden stämmer, eftersom telefonens klocka kan gå fel. Efter att meddelandet har skickats kan tiden inte längre ändras. Den sparas lika länge som meddelandet (<a href="#9">avsnitt 9</a>). Rättslig grund: art. 6.1 b GDPR.</p>
   <div class="note">
     <p><strong>Hälsa i meddelanden:</strong> Om ni väljer ämnet ”Hälsa” eller skriver om ert barns sjukdomar, behandlingar eller mediciner kan meddelanden och foton vara uppgifter om hälsa – en särskild kategori av personuppgifter (art. 9 GDPR). Sådana uppgifter är frivilliga; de uppstår bara för att ni medvetet skriver och skickar dem (art. 9.2 a GDPR), så att båda föräldrarna är informerade. Vi behandlar dem bara för att leverera meddelandet till den andra föräldern och spara det i historiken; bara föräldrarna i familjen kan se dem, inte närstående. Vid ämnet ”Hälsa” visar låsskärmen bara ”Nytt meddelande”, utan ämne. Skriv bara det som den andra föräldern verkligen behöver veta.</p>
   </div>
 
   <h3>f) Utgifter</h3>
-  <p>Beskrivning, belopp, vem som har betalat, fördelning, barn, foto av kvittot, status (öppen, bekräftad, avvisad med anledning, reglerad) samt vem som har fattat beslut och när. Om du raderar en utgift finns den kvar sparad och visas i PDF-utdraget med tillägget ”(raderad)”. Rättslig grund: art. 6.1 b GDPR.</p>
+  <p>Beskrivning, belopp, vem som har betalat, fördelning, barn, foto av kvittot, status (öppen, bekräftad, avvisad med anledning, reglerad) samt vem som har fattat beslut och när. Om du raderar en utgift finns den kvar sparad och visas i PDF-utdraget med tillägget ”(raderad)”. Från appversion 1.0.23 sparar vi även för varje utgift tiden enligt telefonen när du trycker på ”Spara” (se bokstav e). Den sparas lika länge som utgiften, även om du raderar utgiften. Rättslig grund: art. 6.1 b GDPR.</p>
   <p>Utan Familj Pro kan ni lägga in upp till 5 utgifter per kalendermånad och familj (båda föräldrarna tillsammans), med Familj Pro utan månadsgräns. För den här gränsen räknar vår server månadens befintliga utgifter; det uppstår inga ytterligare uppgifter.</p>
 
   <h3>g) Historik</h3>
@@ -191,7 +192,18 @@
     <li>upphör – <strong>om du är närstående</strong> – din läsåtkomst; familjens uppgifter påverkas inte av det;</li>
     <li>raderas – <strong>om du var ensam i familjen</strong> (närstående räknas inte) – hela familjen med alla uppgifter inklusive foton och kvitton, liksom all läsåtkomst för närstående och alla inbjudningar och kalenderlänkar i familjen. De närståendes konton finns kvar tills de själva raderar dem.</li>
   </ul>
-  <p>Om du tar bort ett barn, en händelse eller ett undantag från schemat döljer appen posten. På vår server ligger den kvar, även uppgifterna i barnmappen, tills hela familjen raderas. På begäran raderar vi dessa uppgifter tidigare: skriv till oss på <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. I historiken finns barnets namn, händelsens titel och datum samt undantagets datum kvar.</p>
+  <p>Om du tar bort ett barn, en händelse eller ett undantag från schemat döljer appen posten direkt. Efter 30 dagar raderar vi ur vår databas:</p>
+  <ul>
+    <li>de borttagna händelserna och undantagen;</li>
+    <li>för ett barn alla uppgifter i barnmappen och födelsedagen.</li>
+  </ul>
+  <p>Detta ligger kvar tills hela familjen raderas:</p>
+  <ul>
+    <li>barnets namn och färg, eftersom schemat och utgifterna hänvisar till dem;</li>
+    <li>barnets händelser som ni inte har tagit bort var för sig;</li>
+    <li>bytesförfrågningar med anledning, svar och, om den har angetts, platsen för överlämningen;</li>
+    <li>historiken: vem som har lagt in, ändrat eller tagit bort något och när, med barnets namn, händelsens titel och tid, undantagets period och typ och hos vilken förälder barnet är de dagarna. För barnmappen står där bara vilken uppgift som har ändrats, till exempel ”Allergier”, men inte innehållet.</li>
+  </ul>
   <p>Om en närstående tas bort eller själv avslutar sin åtkomst upphör läsåtkomsten genast. Återkallade kalenderlänkar samt inlösta, utgångna eller tillbakadragna inbjudningar raderar vi automatiskt 30 dagar senare, misslyckade försök med inbjudningskoder efter en dag. Posterna i historiken (”… kan nu läsa schemat och händelserna” respektive ”… har inte längre läsåtkomst”, i båda fallen med det namn som föräldrarna har angett) finns kvar, precis som resten av historiken.</p>
   <p>Köpkvitton bevarar butikerna, Paddle och RevenueCat enligt sina egna tidsfrister. Lagstadgade skyldigheter att bevara uppgifter påverkas inte. Mer om detta: <a href="/sv/delete-account.html">Radera konto och data</a>.</p>
 

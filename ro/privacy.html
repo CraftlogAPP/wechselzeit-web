@@ -78,12 +78,13 @@
 
   <h3>e) Mesaje</h3>
   <p>Textul, subiectul opțional, cu Familie Pro până la 4 fotografii pe mesaj, data și ora conform serverului și confirmarea de citire („citit la”). După trimitere, mesajele nu mai pot fi modificate sau șterse, în mod intenționat – nici de către noi, în funcționarea normală. Aceasta este o funcție de bază a aplicației, pentru ca înțelegerile să poată fi urmărite și ulterior. Excepție: eliminarea la cerere în temeiul RGPD (<a href="#10">punctul 10</a>). Temei juridic: art. 6 alin. (1) lit. (b) din RGPD.</p>
+  <p><strong>Ora conform telefonului:</strong> Ce scrieți fără rețea ajunge la noi mai târziu. De aceea, de la versiunea 1.0.23 a aplicației, salvăm la fiecare mesaj și ora pe care o arată telefonul dumneavoastră când atingeți „Trimiteți”. Dacă această oră este în viitor sau înainte de crearea familiei dumneavoastră, nu o salvăm. Dacă diferă cu peste 10 minute de ora conform serverului, la mesaj apare „Introdus la … conform telefonului”, inclusiv în extrasul PDF. Ambii părinți văd acest lucru de îndată ce au această versiune a aplicației. Nu putem verifica dacă ora este corectă, deoarece ceasul telefonului poate fi greșit. După trimitere, ora nu mai poate fi modificată. Rămâne salvată la fel de mult timp ca mesajul (<a href="#9">punctul 9</a>). Temei juridic: art. 6 alin. (1) lit. (b) din RGPD.</p>
   <div class="note">
     <p><strong>Sănătatea în mesaje:</strong> dacă alegeți subiectul „Sănătate” sau scrieți despre boli, tratamente sau medicamente ale copilului dumneavoastră, mesajele și fotografiile pot fi date privind sănătatea – o categorie specială de date cu caracter personal (art. 9 din RGPD). Astfel de informații sunt opționale; ele apar numai pentru că le scrieți și le trimiteți în mod conștient (art. 9 alin. (2) lit. (a) din RGPD), pentru ca ambii părinți să fie informați. Le prelucrăm numai pentru a transmite mesajul celuilalt părinte și pentru a-l stoca în istoric; le pot vedea numai părinții din familie, nu și persoanele apropiate. La subiectul „Sănătate”, pe ecranul blocat apare numai „Mesaj nou”, fără subiect. Vă rugăm să scrieți numai ceea ce celălalt părinte trebuie să știe cu adevărat.</p>
   </div>
 
   <h3>f) Cheltuieli</h3>
-  <p>Denumirea, suma, cine a plătit, împărțirea, copilul, fotografia bonului, starea (în așteptare, confirmată, respinsă cu motiv, achitată), precum și cine a decis și când. Dacă ștergeți o cheltuială, aceasta rămâne salvată și apare în extrasul PDF cu mențiunea „(ștearsă)”. Temei juridic: art. 6 alin. (1) lit. (b) din RGPD.</p>
+  <p>Denumirea, suma, cine a plătit, împărțirea, copilul, fotografia bonului, starea (în așteptare, confirmată, respinsă cu motiv, achitată), precum și cine a decis și când. Dacă ștergeți o cheltuială, aceasta rămâne salvată și apare în extrasul PDF cu mențiunea „(ștearsă)”. De la versiunea 1.0.23 a aplicației, salvăm și la fiecare cheltuială ora conform telefonului când atingeți „Salvați” (a se vedea litera e). Rămâne salvată la fel de mult timp ca și cheltuiala, chiar dacă ștergeți cheltuiala. Temei juridic: art. 6 alin. (1) lit. (b) din RGPD.</p>
   <p>Fără Familie Pro puteți introduce până la 5 cheltuieli pe lună calendaristică și familie (ambii părinți împreună), iar cu Familie Pro, fără limită lunară. Pentru această limită, serverul nostru numără înregistrările existente din luna respectivă; nu rezultă date suplimentare.</p>
 
   <h3>g) Istoric</h3>
@@ -191,7 +192,18 @@
     <li><strong>dacă sunteți o persoană apropiată</strong>, accesul dumneavoastră de vizualizare se încheie; datele familiei nu sunt afectate;</li>
     <li><strong>dacă erați singura persoană din familie</strong> (persoanele apropiate nu se numără), se șterge întreaga familie cu toate datele, inclusiv fotografiile și bonurile, precum și accesul de vizualizare al tuturor persoanelor apropiate, invitațiile și linkurile de calendar ale familiei. Conturile persoanelor apropiate rămân până când acestea și le șterg singure.</li>
   </ul>
-  <p>Dacă eliminați un copil, un eveniment sau o excepție de la program, aplicația ascunde înregistrarea. Pe serverul nostru aceasta rămâne salvată, inclusiv informațiile din fișa copilului, până la ștergerea întregii familii. La cerere ștergem aceste informații mai devreme: scrieți-ne la <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. În istoric rămân numele copilului, titlul și data evenimentului și data excepției.</p>
+  <p>Dacă eliminați un copil, un eveniment sau o excepție de la program, aplicația ascunde imediat înregistrarea. După 30 de zile ștergem din baza noastră de date:</p>
+  <ul>
+    <li>evenimentele și excepțiile eliminate;</li>
+    <li>în cazul unui copil, toate informațiile din fișa copilului și data nașterii.</li>
+  </ul>
+  <p>Rămân salvate până la ștergerea întregii familii:</p>
+  <ul>
+    <li>numele și culoarea copilului, deoarece programul și cheltuielile fac trimitere la ele;</li>
+    <li>evenimentele copilului pe care nu le-ați eliminat separat;</li>
+    <li>cererile de schimb cu motivul, răspunsul și, dacă a fost indicat, locul predării;</li>
+    <li>istoricul: cine și când a introdus, a modificat sau a eliminat ceva, cu numele copilului, titlul și ora evenimentului, perioada și tipul excepției și părintele la care se află copilul în acele zile. La fișa copilului apare doar ce informație a fost modificată, de exemplu „Alergii”, nu și conținutul ei.</li>
+  </ul>
   <p>Dacă o persoană apropiată este eliminată sau iese din proprie inițiativă, accesul ei de vizualizare se încheie imediat. Linkurile de calendar revocate, precum și invitațiile folosite, expirate sau retrase le ștergem automat după 30 de zile, iar încercările nereușite cu coduri de invitație, după o zi. Înregistrările din istoric („… poate vedea acum programul și evenimentele”, respectiv „… nu mai are acces de vizualizare”, fiecare cu numele atribuit de părinți) se păstrează ca restul istoricului.</p>
   <p>Dovezile de cumpărare sunt păstrate de magazine, de Paddle și de RevenueCat conform propriilor termene. Obligațiile legale de păstrare rămân neafectate. Mai multe despre acest subiect: <a href="/ro/delete-account.html">Ștergeți contul și datele</a>.</p>
 

@@ -78,12 +78,13 @@
 
   <h3>e) Wiadomości</h3>
   <p>Tekst, opcjonalny temat, z Rodziną Pro do 4 zdjęć w wiadomości, czas według serwera i potwierdzenie przeczytania („przeczytano”). Wiadomości po wysłaniu celowo nie można już zmienić ani usunąć – w ramach normalnego działania nie możemy tego zrobić także my. To podstawowa funkcja aplikacji, dzięki której ustalenia można później prześledzić. Wyjątek: usunięcie na wniosek zgodnie z RODO (<a href="#10">punkt 10</a>). Podstawa prawna: art. 6 ust. 1 lit. b RODO.</p>
+  <p><strong>Godzina według telefonu:</strong> To, co napiszesz bez zasięgu, dociera do nas później. Dlatego od wersji aplikacji 1.0.23 przy każdej wiadomości zapisujemy dodatkowo godzinę, którą pokazuje twój telefon, gdy dotykasz „Wyślij”. Jeśli ta godzina przypada w przyszłości lub przed utworzeniem waszej rodziny, nie zapisujemy jej. Jeśli różni się o ponad 10 minut od czasu według serwera, przy wiadomości widnieje „Według telefonu zapisano …”, także w zestawieniu PDF. Widzą to oboje rodzice, gdy tylko mają tę wersję aplikacji. Nie możemy sprawdzić, czy godzina jest prawidłowa, bo zegar w telefonie może źle chodzić. Po wysłaniu nie można jej już zmienić. Pozostaje zapisana tak długo jak wiadomość (<a href="#9">punkt 9</a>). Podstawa prawna: art. 6 ust. 1 lit. b RODO.</p>
   <div class="note">
     <p><strong>Zdrowie w wiadomościach:</strong> Jeśli wybieracie temat „Zdrowie” albo piszecie o chorobach, leczeniu lub lekach swojego dziecka, wiadomości i zdjęcia mogą stanowić dane dotyczące zdrowia – szczególną kategorię danych osobowych (art. 9 RODO). Takie informacje są dobrowolne; powstają tylko dlatego, że świadomie je piszecie i wysyłacie (art. 9 ust. 2 lit. a RODO), aby oboje rodzice byli poinformowani. Przetwarzamy je tylko po to, aby dostarczyć wiadomość drugiemu rodzicowi i zapisać ją w historii; widzieć je mogą tylko rodzice w danej rodzinie, a nie bliskie osoby. Przy temacie „Zdrowie” na ekranie blokady pojawia się tylko „Nowa wiadomość”, bez tematu. Prosimy, piszcie tylko to, co drugi rodzic naprawdę musi wiedzieć.</p>
   </div>
 
   <h3>f) Wydatki</h3>
-  <p>Nazwa, kwota, kto zapłacił, podział, dziecko, zdjęcie paragonu, status (otwarty, potwierdzony, odrzucony z podaniem powodu, rozliczony) oraz kto i kiedy podjął decyzję. Jeśli usuniesz wydatek, pozostanie on zapisany i będzie widoczny w zestawieniu PDF z dopiskiem „(usunięto)”. Podstawa prawna: art. 6 ust. 1 lit. b RODO.</p>
+  <p>Nazwa, kwota, kto zapłacił, podział, dziecko, zdjęcie paragonu, status (otwarty, potwierdzony, odrzucony z podaniem powodu, rozliczony) oraz kto i kiedy podjął decyzję. Jeśli usuniesz wydatek, pozostanie on zapisany i będzie widoczny w zestawieniu PDF z dopiskiem „(usunięto)”. Od wersji aplikacji 1.0.23 także przy każdym wydatku zapisujemy dodatkowo godzinę według telefonu, gdy dotykasz „Zapisz” (zob. litera e). Pozostaje ona zapisana tak długo jak wydatek, także gdy usuniesz wydatek. Podstawa prawna: art. 6 ust. 1 lit. b RODO.</p>
   <p>Bez Rodziny Pro możecie wpisać do 5 wydatków na miesiąc kalendarzowy i rodzinę (oboje rodzice łącznie), a z Rodziną Pro nie ma limitu miesięcznego. Na potrzeby tego limitu nasz serwer liczy istniejące wpisy z danego miesiąca; nie powstają przy tym żadne dodatkowe dane.</p>
 
   <h3>g) Historia</h3>
@@ -191,7 +192,18 @@
     <li><strong>jeśli jesteś bliską osobą</strong> – kończy się twój dostęp do podglądu; danych rodziny to nie narusza;</li>
     <li><strong>jeśli w rodzinie nie było nikogo poza tobą</strong> (bliskie osoby się tu nie liczą) – usuwana jest cała rodzina ze wszystkimi danymi, w tym ze zdjęciami i paragonami, a także wszystkie dostępy do podglądu dla bliskich osób, zaproszenia i linki do kalendarza tej rodziny. Konta bliskich osób istnieją dalej, dopóki same ich nie usuną.</li>
   </ul>
-  <p>Jeśli usuniesz dziecko, wydarzenie lub wyjątek od planu, aplikacja ukryje wpis. Na naszym serwerze pozostaje on zapisany, także informacje z teczki dziecka, do czasu usunięcia całej rodziny. Na życzenie usuniemy te informacje wcześniej: napisz do nas na adres <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. W historii pozostają imię dziecka, tytuł i termin wydarzenia i data wyjątku.</p>
+  <p>Jeśli usuniesz dziecko, wydarzenie lub wyjątek od planu, aplikacja od razu ukryje wpis. Po 30 dniach usuwamy z naszej bazy danych:</p>
+  <ul>
+    <li>te wydarzenia i wyjątki;</li>
+    <li>w przypadku dziecka wszystkie informacje z teczki dziecka oraz datę urodzin.</li>
+  </ul>
+  <p>Do czasu usunięcia całej rodziny pozostają zapisane:</p>
+  <ul>
+    <li>imię i kolor dziecka, ponieważ odwołują się do nich plan i wydatki;</li>
+    <li>wydarzenia dziecka, których nie usunęliście osobno;</li>
+    <li>prośby o zamianę z uzasadnieniem, odpowiedzią i, jeśli je podano, miejscem przekazania;</li>
+    <li>historia: kto i kiedy coś wpisał, zmienił lub usunął, z imieniem dziecka, tytułem i terminem wydarzenia, okresem i rodzajem wyjątku oraz informacją, u którego rodzica dziecko jest w tych dniach. W przypadku teczki dziecka widać tam tylko, która informacja została zmieniona, na przykład „Alergie”, ale nie jej treść.</li>
+  </ul>
   <p>Jeśli bliska osoba zostanie usunięta lub sama zakończy dostęp, podgląd kończy się od razu. Unieważnione linki do kalendarza oraz wykorzystane, wygasłe lub wycofane zaproszenia usuwamy automatycznie po 30 dniach, a nieudane próby z kodami zaproszenia po jednym dniu. Wpisy w historii („… ma teraz podgląd planu i wydarzeń” lub „… nie ma już dostępu do podglądu”, zawsze z nazwą nadaną przez rodziców) pozostają tak jak reszta historii.</p>
   <p>Potwierdzenia zakupu przechowują sklepy, Paddle i RevenueCat zgodnie z własnymi okresami przechowywania. Ustawowe obowiązki przechowywania pozostają nienaruszone. Więcej na ten temat: <a href="/pl/delete-account.html">Usuń konto i dane</a>.</p>
 

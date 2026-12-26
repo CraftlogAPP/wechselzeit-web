@@ -78,12 +78,13 @@
 
   <h3>e) Messages</h3>
   <p>Text, optional topic, with Family Pro up to 4 photos per message, the time according to the server and the read receipt (“read on”). Once sent, messages deliberately cannot be changed or deleted – not by us either in normal operation. This is a core function of the app, so that arrangements remain traceable. Exception: removal on request under the GDPR (<a href="#10">section 10</a>). Legal basis: Art. 6(1)(b) GDPR.</p>
+  <p><strong>Time according to the phone:</strong> What you write without a connection reaches us later. From app version 1.0.23, we therefore also store with every message the time your phone shows when you tap “Send”. If that time is in the future or before your family was created, we do not store it. If it differs from the time according to the server by more than 10 minutes, the message shows “Entered on … according to the phone”, also in the PDF export. Both parents see this once they have this app version. We cannot check whether the time is right, because the clock on the phone may be wrong. It cannot be changed after sending. It stays stored for as long as the message (<a href="#9">section 9</a>). Legal basis: Art. 6(1)(b) GDPR.</p>
   <div class="note">
     <p><strong>Health in messages:</strong> If you choose the topic “Health” or write about your child’s illnesses, treatments or medication, messages and photos can be health data – a special category of personal data (Art. 9 GDPR). Such information is voluntary; it only arises because you deliberately write and send it (Art. 9(2)(a) GDPR), so that both parents are informed. We process it only to deliver the message to the other parent and to store it in the history; only the parents in the family can see it, not caregivers. With the topic “Health”, the lock screen only shows “New message”, without the topic. Please only write what the other parent really needs to know.</p>
   </div>
 
   <h3>f) Expenses</h3>
-  <p>Description, amount, who paid, split, child, photo of the receipt, status (open, confirmed, declined with a reason, settled) and who decided when. If you delete an expense, it remains stored and appears in the PDF export marked “(deleted)”. Legal basis: Art. 6(1)(b) GDPR.</p>
+  <p>Description, amount, who paid, split, child, photo of the receipt, status (open, confirmed, declined with a reason, settled) and who decided when. If you delete an expense, it remains stored and appears in the PDF export marked “(deleted)”. From app version 1.0.23, we also store the time according to the phone with every expense when you tap “Save” (see letter e). It stays stored for as long as the expense, even if you delete the expense. Legal basis: Art. 6(1)(b) GDPR.</p>
   <p>Without Family Pro, you can enter up to 5 expenses per calendar month and family (both parents together); with Family Pro, there is no monthly limit. For this limit, our server counts the existing entries of the month; no additional data is created.</p>
 
   <h3>g) History</h3>
@@ -191,7 +192,18 @@
     <li>your view access ends – <strong>if you are a caregiver</strong>; the family’s data is not affected;</li>
     <li>the whole family with all its data including photos and receipts is deleted – <strong>if you were alone in the family</strong> (caregivers do not count) –, as are all view access for caregivers, invitations and calendar links of the family. The caregivers’ accounts remain until they delete them themselves.</li>
   </ul>
-  <p>If you remove a child, an event or an exception to the schedule, the app hides the entry. It stays stored on our server, including the details from the child folder, until the whole family is deleted. If you ask us to, we will delete these details earlier: write to us at <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. The child’s name, the title and time of the event and the date of the exception remain in the history.</p>
+  <p>If you remove a child, an event or an exception to the schedule, the app hides the entry immediately. After 30 days we delete from our database:</p>
+  <ul>
+    <li>the removed events and exceptions;</li>
+    <li>for a child, all details from the child folder and the birthday.</li>
+  </ul>
+  <p>The following stay stored until the whole family is deleted:</p>
+  <ul>
+    <li>the child’s name and colour, because the schedule and expenses refer to them;</li>
+    <li>the child’s events that you have not removed individually;</li>
+    <li>swap requests with reason, answer and, if given, the place of the handover;</li>
+    <li>the history: who entered, changed or removed something and when, with the child’s name, the title and time of the event, the period and type of the exception and which parent the child is with on those days. For the child folder, it only shows which detail was changed, for example “Allergies”, but not the content.</li>
+  </ul>
   <p>If a caregiver is removed or leaves, their view access ends immediately. We automatically delete revoked calendar links and redeemed, expired or withdrawn invitations 30 days later, and failed attempts with invitation codes after one day. The entries in the history (“… can now view the schedule and events” or “… no longer has view access”, each with the name the parents have given) are kept like the rest of the history.</p>
   <p>Purchase receipts are kept by the stores, Paddle and RevenueCat according to their own retention periods. Statutory retention obligations remain unaffected. More on this: <a href="/en/delete-account.html">Delete account and data</a>.</p>
 

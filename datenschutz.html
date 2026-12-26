@@ -69,12 +69,13 @@
 
   <h3>e) Nachrichten</h3>
   <p>Text, optionales Thema, mit Familie Pro bis zu 4 Fotos je Nachricht, der Zeitpunkt laut Server und die Lesebestätigung („gelesen am“). Nachrichten lassen sich nach dem Senden bewusst nicht mehr ändern oder löschen – auch nicht von uns im normalen Betrieb. Das ist eine Kernfunktion der App, damit Absprachen nachvollziehbar bleiben. Ausnahme: Entfernen auf Antrag nach der DSGVO (<a href="#10">Abschnitt 10</a>). Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+  <p><strong>Uhrzeit laut Handy:</strong> Was du ohne Netz schreibst, kommt später bei uns an. Deshalb speichern wir ab App-Version 1.0.23 bei jeder Nachricht zusätzlich die Uhrzeit, die dein Handy anzeigt, wenn du auf „Senden“ tippst. Liegt sie in der Zukunft oder vor dem Anlegen eurer Familie, speichern wir sie nicht. Weicht sie mehr als 10 Minuten vom Zeitpunkt laut Server ab, steht bei der Nachricht „Laut Handy erfasst am …“, auch im PDF-Auszug. Das sehen beide Eltern, sobald sie diese App-Version haben. Ob sie stimmt, können wir nicht prüfen, denn die Uhr am Handy kann falsch gehen. Nach dem Senden lässt sie sich nicht mehr ändern. Gespeichert bleibt sie so lange wie die Nachricht (<a href="#9">Abschnitt 9</a>). Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
   <div class="note">
     <p><strong>Gesundheit in Nachrichten:</strong> Wählt ihr das Thema „Gesundheit“ oder schreibt ihr über Krankheiten, Behandlungen oder Medikamente eures Kindes, können Nachrichten und Fotos Gesundheitsdaten sein – eine besondere Kategorie personenbezogener Daten (Art. 9 DSGVO). Solche Angaben sind freiwillig; sie entstehen nur, weil ihr sie bewusst schreibt und sendet (Art. 9 Abs. 2 lit. a DSGVO), damit beide Eltern Bescheid wissen. Wir verarbeiten sie nur, um die Nachricht dem anderen Elternteil zuzustellen und im Verlauf zu speichern; sehen können sie nur die Eltern der Familie, nicht Bezugspersonen. Auf dem Sperrbildschirm erscheint beim Thema „Gesundheit“ nur „Neue Nachricht“, ohne Thema. Schreibt bitte nur, was der andere Elternteil wirklich wissen muss.</p>
   </div>
 
   <h3>f) Ausgaben</h3>
-  <p>Bezeichnung, Betrag, wer bezahlt hat, Aufteilung, Kind, Foto des Belegs, Status (offen, bestätigt, abgelehnt mit Grund, ausgeglichen) sowie wer wann entschieden hat. Löschst du eine Ausgabe, bleibt sie gespeichert und steht im PDF-Auszug mit dem Zusatz „(gelöscht)“. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+  <p>Bezeichnung, Betrag, wer bezahlt hat, Aufteilung, Kind, Foto des Belegs, Status (offen, bestätigt, abgelehnt mit Grund, ausgeglichen) sowie wer wann entschieden hat. Löschst du eine Ausgabe, bleibt sie gespeichert und steht im PDF-Auszug mit dem Zusatz „(gelöscht)“. Ab App-Version 1.0.23 speichern wir auch bei jeder Ausgabe zusätzlich die Uhrzeit laut Handy, wenn du auf „Speichern“ tippst (siehe Buchstabe e). Sie bleibt so lange gespeichert wie die Ausgabe, auch wenn du die Ausgabe löschst. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
   <p>Ohne Familie Pro könnt ihr bis zu 5 Ausgaben je Kalendermonat und Familie eintragen (beide Eltern zusammen), mit Familie Pro ohne Monatsgrenze. Für diese Grenze zählt unser Server die vorhandenen Einträge des Monats; zusätzliche Daten entstehen dabei nicht.</p>
 
   <h3>g) Verlauf</h3>
@@ -182,7 +183,18 @@
     <li>endet – <strong>bist du Bezugsperson</strong> – dein Lesezugang; die Daten der Familie bleiben davon unberührt;</li>
     <li>wird – <strong>warst du allein in der Familie</strong> (Bezugspersonen zählen dabei nicht mit) – die ganze Familie mit allen Daten einschließlich Fotos und Belegen gelöscht, ebenso alle Lesezugänge von Bezugspersonen, Einladungen und Kalender-Links der Familie. Die Konten der Bezugspersonen bleiben bestehen, bis sie sie selbst löschen.</li>
   </ul>
-  <p>Entfernst du ein Kind, einen Termin oder eine Ausnahme vom Plan, blendet die App den Eintrag aus. Auf unserem Server bleibt er gespeichert, auch die Angaben aus der Kind-Mappe, bis die ganze Familie gelöscht wird. Auf Wunsch löschen wir diese Angaben früher: Schreib uns an <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. Im Verlauf bleiben der Name des Kindes, Titel und Zeit des Termins und das Datum der Ausnahme stehen.</p>
+  <p>Entfernst du ein Kind, einen Termin oder eine Ausnahme vom Plan, blendet die App den Eintrag sofort aus. Nach 30 Tagen löschen wir aus unserer Datenbank:</p>
+  <ul>
+    <li>die entfernten Termine und Ausnahmen;</li>
+    <li>bei einem Kind alle Angaben aus der Kind-Mappe und den Geburtstag.</li>
+  </ul>
+  <p>Gespeichert bleiben, bis die ganze Familie gelöscht wird:</p>
+  <ul>
+    <li>Name und Farbe des Kindes, weil Plan und Ausgaben darauf verweisen;</li>
+    <li>Termine des Kindes, die ihr nicht einzeln entfernt habt;</li>
+    <li>Tausch-Anfragen mit Begründung, Antwort und, falls angegeben, Übergabeort;</li>
+    <li>der Verlauf: wer wann etwas eingetragen, geändert oder entfernt hat, mit dem Namen des Kindes, Titel und Zeit des Termins, Zeitraum und Art der Ausnahme und bei welchem Elternteil das Kind an diesen Tagen ist. Bei der Kind-Mappe steht dort nur, welche Angabe geändert wurde, zum Beispiel „Allergien“, aber nicht der Inhalt.</li>
+  </ul>
   <p>Wird eine Bezugsperson entfernt oder geht sie selbst, endet ihr Lesezugang sofort. Widerrufene Kalender-Links sowie eingelöste, abgelaufene oder zurückgezogene Einladungen löschen wir automatisch 30 Tage danach, Fehlversuche bei Einladungs-Codes nach einem Tag. Die Einträge im Verlauf („… kann jetzt Plan und Termine lesen“ bzw. „… hat keinen Lesezugang mehr“, jeweils mit dem Namen, den die Eltern vergeben haben) bleiben wie der übrige Verlauf erhalten.</p>
   <p>Kaufbelege bewahren die Stores, Paddle und RevenueCat nach ihren eigenen Fristen auf. Gesetzliche Aufbewahrungspflichten bleiben unberührt. Mehr dazu: <a href="konto-loeschung.html">Konto und Daten löschen</a>.</p>
 

@@ -78,12 +78,13 @@
 
   <h3>e) Messaggi</h3>
   <p>Testo, argomento facoltativo, con Famiglia Pro fino a 4 foto per messaggio, data e ora secondo il server e conferma di lettura («letto il»). Dopo l’invio, i messaggi volutamente non si possono più modificare né eliminare – nemmeno da parte nostra nel normale funzionamento. È una funzione centrale dell’app, affinché gli accordi restino ricostruibili. Eccezione: rimozione su richiesta ai sensi del GDPR (<a href="#10">punto 10</a>). Base giuridica: art. 6, par. 1, lett. b) GDPR.</p>
+  <p><strong>Ora secondo il telefono:</strong> Quello che scrivi senza rete ci arriva più tardi. Per questo, dalla versione 1.0.23 dell’app, per ogni messaggio salviamo anche l’ora che il tuo telefono mostra quando tocchi «Invia». Se quest’ora è nel futuro o precedente alla creazione della vostra famiglia, non la salviamo. Se si discosta di oltre 10 minuti dall’ora secondo il server, accanto al messaggio compare «Registrato il … secondo il telefono», anche nell’estratto PDF. Lo vedono entrambi i genitori, non appena hanno questa versione dell’app. Non possiamo verificare se l’ora sia giusta, perché l’orologio del telefono può essere sbagliato. Dopo l’invio non si può più modificare. Resta salvata per tutto il tempo in cui resta salvato il messaggio (<a href="#9">punto 9</a>). Base giuridica: art. 6, par. 1, lett. b) GDPR.</p>
   <div class="note">
     <p><strong>Salute nei messaggi:</strong> se scegliete l’argomento «Salute» o scrivete di malattie, cure o farmaci di vostro figlio, i messaggi e le foto possono essere dati relativi alla salute – una categoria particolare di dati personali (art. 9 GDPR). Queste informazioni sono facoltative; esistono solo perché le scrivete e le inviate consapevolmente (art. 9, par. 2, lett. a) GDPR), affinché entrambi i genitori siano informati. Le trattiamo solo per recapitare il messaggio all’altro genitore e per salvarlo nella cronologia; possono vederle solo i genitori della famiglia, non le persone di riferimento. Con l’argomento «Salute», nella schermata di blocco compare solo «Nuovo messaggio», senza argomento. Scrivete solo ciò che l’altro genitore deve davvero sapere.</p>
   </div>
 
   <h3>f) Spese</h3>
-  <p>Descrizione, importo, chi ha pagato, ripartizione, figlio, foto della ricevuta, stato (in sospeso, confermata, rifiutata con motivo, saldata) nonché chi ha deciso e quando. Se elimini una spesa, questa resta salvata e compare nell’estratto PDF con l’indicazione «(eliminata)». Base giuridica: art. 6, par. 1, lett. b) GDPR.</p>
+  <p>Descrizione, importo, chi ha pagato, ripartizione, figlio, foto della ricevuta, stato (in sospeso, confermata, rifiutata con motivo, saldata) nonché chi ha deciso e quando. Se elimini una spesa, questa resta salvata e compare nell’estratto PDF con l’indicazione «(eliminata)». Dalla versione 1.0.23 dell’app, anche per ogni spesa salviamo l’ora secondo il telefono quando tocchi «Salva» (vedi lettera e). Resta salvata per tutto il tempo in cui resta salvata la spesa, anche se elimini la spesa. Base giuridica: art. 6, par. 1, lett. b) GDPR.</p>
   <p>Senza Famiglia Pro potete inserire fino a 5 spese per mese solare e famiglia (entrambi i genitori insieme), con Famiglia Pro senza limite mensile. Per questo limite il nostro server conta le voci presenti nel mese; non vengono generati dati aggiuntivi.</p>
 
   <h3>g) Cronologia</h3>
@@ -191,7 +192,18 @@
     <li><strong>se sei una persona di riferimento</strong>, il tuo accesso in lettura termina; i dati della famiglia non ne sono interessati;</li>
     <li><strong>se nella famiglia c’eri solo tu</strong> (le persone di riferimento non contano), viene eliminata l’intera famiglia con tutti i dati, comprese foto e ricevute, così come tutti gli accessi in lettura delle persone di riferimento, gli inviti e i link al calendario della famiglia. Gli account delle persone di riferimento restano finché non li eliminano loro stesse.</li>
   </ul>
-  <p>Se rimuovi un figlio, un impegno o un’eccezione al programma, l’app nasconde la voce. Sul nostro server resta memorizzata, comprese le informazioni della scheda figli, finché non viene eliminata l’intera famiglia. Su richiesta cancelliamo prima queste informazioni: scrivici a <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. Nella cronologia restano il nome del figlio, il titolo e la data dell’impegno e la data dell’eccezione.</p>
+  <p>Se rimuovi un figlio, un impegno o un’eccezione al programma, l’app nasconde subito la voce. Dopo 30 giorni cancelliamo dalla nostra banca dati:</p>
+  <ul>
+    <li>gli impegni e le eccezioni rimossi;</li>
+    <li>per un figlio, tutte le informazioni della scheda figli e la data di nascita.</li>
+  </ul>
+  <p>Restano memorizzati finché non viene eliminata l’intera famiglia:</p>
+  <ul>
+    <li>il nome e il colore del figlio, perché il programma e le spese vi fanno riferimento;</li>
+    <li>gli impegni del figlio che non avete rimosso singolarmente;</li>
+    <li>le richieste di scambio con motivo, risposta e, se indicato, luogo del passaggio;</li>
+    <li>la cronologia: chi ha inserito, modificato o rimosso qualcosa e quando, con il nome del figlio, il titolo e l’ora dell’impegno, il periodo e il tipo dell’eccezione e il genitore presso cui il figlio si trova in quei giorni. Per la scheda figli indica solo quale informazione è stata modificata, ad esempio «Allergie», ma non il contenuto.</li>
+  </ul>
   <p>Se una persona di riferimento viene rimossa o esce di propria iniziativa, il suo accesso in lettura termina subito. I link al calendario revocati nonché gli inviti utilizzati, scaduti o ritirati li cancelliamo automaticamente 30 giorni dopo, i tentativi non riusciti con i codici d’invito dopo un giorno. Le voci nella cronologia («… ora può vedere il programma e gli impegni» o «… non ha più l’accesso in lettura», ciascuna con il nome assegnato dai genitori) restano come il resto della cronologia.</p>
   <p>Le ricevute di acquisto sono conservate dagli store, da Paddle e da RevenueCat secondo i rispettivi termini. Restano impregiudicati gli obblighi legali di conservazione. Maggiori informazioni: <a href="/it/delete-account.html">Elimina account e dati</a>.</p>
 

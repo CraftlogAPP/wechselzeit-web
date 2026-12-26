@@ -78,12 +78,13 @@
 
   <h3>e) Zprávy</h3>
   <p>Text, volitelné téma, s Rodinou Pro až 4 fotografie v jedné zprávě, čas podle serveru a potvrzení o přečtení („přečteno“). Zprávy po odeslání záměrně už nelze změnit ani smazat – v běžném provozu to nemůžeme udělat ani my. Je to základní funkce aplikace, díky které zůstávají dohody dohledatelné. Výjimka: odstranění na žádost podle GDPR (<a href="#10">oddíl 10</a>). Právní základ: čl. 6 odst. 1 písm. b) GDPR.</p>
+  <p><strong>Čas podle telefonu:</strong> Co napíšete bez připojení, dorazí k nám později. Od verze aplikace 1.0.23 proto u každé zprávy ukládáme navíc čas, který váš telefon ukazuje, když klepnete na „Odeslat“. Pokud je tento čas v budoucnosti nebo před založením vaší rodiny, neukládáme ho. Pokud se od času podle serveru liší o více než 10 minut, je u zprávy uvedeno „Podle telefonu zapsáno …“, a to i ve výpisu PDF. Vidí to oba rodiče, jakmile mají tuto verzi aplikace. Zda je čas správný, nemůžeme ověřit, protože hodiny v telefonu mohou jít špatně. Po odeslání ho už nelze změnit. Zůstává uložený stejně dlouho jako zpráva (<a href="#9">oddíl 9</a>). Právní základ: čl. 6 odst. 1 písm. b) GDPR.</p>
   <div class="note">
     <p><strong>Zdraví ve zprávách:</strong> Když zvolíte téma „Zdraví“ nebo píšete o nemocech, léčbě či lécích svého dítěte, mohou být zprávy a fotografie údaji o zdravotním stavu – zvláštní kategorií osobních údajů (čl. 9 GDPR). Takové údaje jsou dobrovolné; vznikají jen proto, že je vědomě píšete a odesíláte (čl. 9 odst. 2 písm. a) GDPR), aby byli oba rodiče informováni. Zpracováváme je jen proto, abychom zprávu doručili druhému rodiči a uložili ji v historii; vidět je mohou jen rodiče v dané rodině, nikoli blízké osoby. Na zamykací obrazovce se u tématu „Zdraví“ zobrazí jen „Nová zpráva“, bez tématu. Pište prosím jen to, co druhý rodič opravdu musí vědět.</p>
   </div>
 
   <h3>f) Výdaje</h3>
-  <p>Název, částka, kdo zaplatil, rozdělení, dítě, fotografie účtenky, stav (čeká, potvrzeno, odmítnuto s uvedením důvodu, vyrovnáno) a také kdo a kdy rozhodl. Když výdaj smažete, zůstane uložený a ve výpisu PDF je uveden s poznámkou „(smazáno)“. Právní základ: čl. 6 odst. 1 písm. b) GDPR.</p>
+  <p>Název, částka, kdo zaplatil, rozdělení, dítě, fotografie účtenky, stav (čeká, potvrzeno, odmítnuto s uvedením důvodu, vyrovnáno) a také kdo a kdy rozhodl. Když výdaj smažete, zůstane uložený a ve výpisu PDF je uveden s poznámkou „(smazáno)“. Od verze aplikace 1.0.23 ukládáme navíc čas podle telefonu i u každého výdaje, když klepnete na „Uložit“ (viz písmeno e). Zůstává uložený stejně dlouho jako výdaj, i když výdaj smažete. Právní základ: čl. 6 odst. 1 písm. b) GDPR.</p>
   <p>Bez Rodiny Pro můžete zapsat až 5 výdajů za kalendářní měsíc a rodinu (oba rodiče dohromady), s Rodinou Pro bez měsíčního limitu. Kvůli tomuto limitu náš server počítá existující záznamy daného měsíce; žádné další údaje přitom nevznikají.</p>
 
   <h3>g) Historie</h3>
@@ -191,7 +192,18 @@
     <li><strong>pokud jste blízká osoba,</strong> skončí váš přístup ke čtení; data rodiny tím zůstávají nedotčena;</li>
     <li><strong>pokud v rodině kromě vás nikdo nebyl</strong> (blízké osoby se přitom nepočítají), smaže se celá rodina se všemi daty včetně fotografií a účtenek, stejně jako všechny přístupy blízkých osob ke čtení, pozvánky a odkazy na kalendář této rodiny. Účty blízkých osob zůstávají, dokud je samy nesmažou.</li>
   </ul>
-  <p>Když odeberete dítě, událost nebo výjimku z plánu, aplikace záznam skryje. Na našem serveru zůstává uložený, včetně údajů ze složky dítěte, dokud není smazána celá rodina. Na přání tyto údaje smažeme dříve: napište nám na <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. V historii zůstává jméno dítěte, název a termín události a datum výjimky.</p>
+  <p>Když odeberete dítě, událost nebo výjimku z plánu, aplikace záznam ihned skryje. Po 30 dnech z naší databáze smažeme:</p>
+  <ul>
+    <li>odebrané události a výjimky;</li>
+    <li>u dítěte všechny údaje ze složky dítěte a datum narození.</li>
+  </ul>
+  <p>Dokud není smazána celá rodina, zůstávají uložené:</p>
+  <ul>
+    <li>jméno a barva dítěte, protože na ně odkazují plán a výdaje;</li>
+    <li>události dítěte, které jste neodebrali jednotlivě;</li>
+    <li>žádosti o výměnu s odůvodněním, odpovědí a místem předání, pokud je uvedeno;</li>
+    <li>historie: kdo a kdy něco zapsal, změnil nebo odebral, se jménem dítěte, názvem a termínem události, obdobím a druhem výjimky a s údajem, u kterého rodiče dítě v těchto dnech je. U složky dítěte je tam jen to, který údaj se změnil, například „Alergie“, ale ne jeho obsah.</li>
+  </ul>
   <p>Když je blízká osoba odstraněna nebo svůj přístup sama ukončí, přístup ke čtení okamžitě skončí. Odvolané odkazy na kalendář a uplatněné, prošlé nebo zpět vzaté pozvánky mažeme automaticky po 30 dnech, neúspěšné pokusy s kódy pozvánek po jednom dni. Záznamy v historii („… teď může číst plán a události“, resp. „… už nemá přístup ke čtení“, vždy s označením, které zadali rodiče) zůstávají zachovány stejně jako zbytek historie.</p>
   <p>Doklady o nákupu uchovávají obchody, Paddle a RevenueCat podle vlastních lhůt. Zákonné povinnosti uchovávání zůstávají nedotčeny. Více k tomu: <a href="/cs/delete-account.html">Smazat účet a data</a>.</p>
 

@@ -78,12 +78,13 @@
 
   <h3>e) Berichten</h3>
   <p>Tekst, optioneel een onderwerp, met Familie Pro maximaal 4 foto’s per bericht, het tijdstip volgens de server en de leesbevestiging (‘gelezen …’). Berichten kunnen na het versturen bewust niet meer worden gewijzigd of verwijderd – ook niet door ons in het normale gebruik. Dat is een kernfunctie van de app, zodat na te gaan blijft wat jullie hebben afgesproken. Uitzondering: verwijdering op verzoek op grond van de AVG (<a href="#10">punt 10</a>). Rechtsgrond: art. 6 lid 1 sub b AVG.</p>
+  <p><strong>Tijd volgens de telefoon:</strong> Wat je zonder netwerk schrijft, komt later bij ons aan. Daarom slaan we vanaf app-versie 1.0.23 bij elk bericht ook de tijd op die je telefoon aangeeft wanneer je op ‘Verzenden’ tikt. Ligt die tijd in de toekomst of vóór het aanmaken van jullie familie, dan slaan we die niet op. Wijkt de tijd meer dan 10 minuten af van het tijdstip volgens de server, dan staat bij het bericht ‘Volgens de telefoon ingevoerd op …’, ook in de PDF. Beide ouders zien dit zodra ze deze app-versie hebben. Of de tijd klopt, kunnen we niet controleren, want de klok van de telefoon kan verkeerd staan. Na het versturen kan de tijd niet meer worden gewijzigd. De tijd blijft even lang opgeslagen als het bericht (<a href="#9">punt 9</a>). Rechtsgrond: art. 6 lid 1 sub b AVG.</p>
   <div class="note">
     <p><strong>Gezondheid in berichten:</strong> Als jullie het onderwerp ‘Gezondheid’ kiezen of schrijven over ziektes, behandelingen of medicijnen van jullie kind, kunnen berichten en foto’s gezondheidsgegevens zijn – een bijzondere categorie van persoonsgegevens (art. 9 AVG). Zulke gegevens zijn vrijwillig; ze ontstaan alleen doordat jullie ze bewust schrijven en versturen (art. 9 lid 2 sub a AVG), zodat beide ouders op de hoogte zijn. Wij verwerken ze alleen om het bericht bij de andere ouder te bezorgen en in de geschiedenis op te slaan; alleen de ouders in de familie kunnen ze zien, naasten niet. Op het vergrendelscherm verschijnt bij het onderwerp ‘Gezondheid’ alleen ‘Nieuw bericht’, zonder onderwerp. Schrijf alleen wat de andere ouder echt moet weten.</p>
   </div>
 
   <h3>f) Uitgaven</h3>
-  <p>Omschrijving, bedrag, wie heeft betaald, verdeling, kind, foto van de bon, status (open, bevestigd, afgewezen met reden, verrekend) en wie wanneer heeft beslist. Verwijder je een uitgave, dan blijft die opgeslagen en staat die in de PDF met de vermelding ‘(verwijderd)’. Rechtsgrond: art. 6 lid 1 sub b AVG.</p>
+  <p>Omschrijving, bedrag, wie heeft betaald, verdeling, kind, foto van de bon, status (open, bevestigd, afgewezen met reden, verrekend) en wie wanneer heeft beslist. Verwijder je een uitgave, dan blijft die opgeslagen en staat die in de PDF met de vermelding ‘(verwijderd)’. Vanaf app-versie 1.0.23 slaan we ook bij elke uitgave de tijd volgens de telefoon op wanneer je op ‘Opslaan’ tikt (zie letter e). Die blijft even lang opgeslagen als de uitgave, ook als je de uitgave verwijdert. Rechtsgrond: art. 6 lid 1 sub b AVG.</p>
   <p>Zonder Familie Pro kunnen jullie maximaal 5 uitgaven per kalendermaand en familie invoeren (beide ouders samen), met Familie Pro zonder maandlimiet. Voor deze limiet telt onze server de aanwezige uitgaven van de maand; daarbij ontstaan geen extra gegevens.</p>
 
   <h3>g) Geschiedenis</h3>
@@ -191,7 +192,18 @@
     <li>eindigt – <strong>als je een naaste bent</strong> – je leestoegang; de gegevens van de familie blijven ongewijzigd;</li>
     <li>wordt – <strong>als je de enige in de familie was</strong> (naasten tellen daarbij niet mee) – de hele familie met alle gegevens inclusief foto’s en bonnen verwijderd, net als alle leestoegang van naasten, uitnodigingen en agendalinks van de familie. De accounts van de naasten blijven bestaan totdat ze die zelf verwijderen.</li>
   </ul>
-  <p>Als je een kind, een afspraak of een uitzondering op het schema verwijdert, verbergt de app de vermelding. Op onze server blijft die opgeslagen, ook de gegevens uit de kindmap, totdat de hele familie wordt verwijderd. Op verzoek verwijderen wij deze gegevens eerder: mail ons op <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. In de geschiedenis blijven de naam van het kind, de titel en het tijdstip van de afspraak en de datum van de uitzondering staan.</p>
+  <p>Als je een kind, een afspraak of een uitzondering op het schema verwijdert, verbergt de app de vermelding meteen. Na 30 dagen wissen wij uit onze database:</p>
+  <ul>
+    <li>de verwijderde afspraken en uitzonderingen;</li>
+    <li>bij een kind alle gegevens uit de kindmap en de verjaardag.</li>
+  </ul>
+  <p>Opgeslagen blijven totdat de hele familie wordt verwijderd:</p>
+  <ul>
+    <li>de naam en de kleur van het kind, omdat het schema en de uitgaven ernaar verwijzen;</li>
+    <li>afspraken van het kind die jullie niet apart hebben verwijderd;</li>
+    <li>ruilverzoeken met reden, antwoord en, als die is ingevuld, de plaats van de overdracht;</li>
+    <li>de geschiedenis: wie wanneer iets heeft ingevoerd, gewijzigd of verwijderd, met de naam van het kind, de titel en het tijdstip van de afspraak, de periode en het soort uitzondering en bij welke ouder het kind op die dagen is. Bij de kindmap staat er alleen welk gegeven is gewijzigd, bijvoorbeeld ‘Allergieën’, maar niet de inhoud.</li>
+  </ul>
   <p>Als een naaste wordt verwijderd of de leestoegang zelf beëindigt, stopt die meteen. Ingetrokken agendalinks en gebruikte, verlopen of ingetrokken uitnodigingen verwijderen wij automatisch 30 dagen later, mislukte pogingen met uitnodigingscodes na één dag. De vermeldingen in de geschiedenis (‘… kan nu het schema en de afspraken lezen’ of ‘… heeft geen leestoegang meer’, telkens met de naam die de ouders hebben gegeven) blijven net als de rest van de geschiedenis bewaard.</p>
   <p>Aankoopbewijzen bewaren de stores, Paddle en RevenueCat volgens hun eigen termijnen. Wettelijke bewaarplichten blijven onverlet. Meer hierover: <a href="/nl/delete-account.html">Account en gegevens verwijderen</a>.</p>
 

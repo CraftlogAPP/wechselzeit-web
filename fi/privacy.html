@@ -78,12 +78,13 @@
 
   <h3>e) Viestit</h3>
   <p>Teksti, valinnainen aihe, Perhe Pro -tilauksella enintään 4 kuvaa viestiä kohti, palvelimen mukainen ajankohta ja lukukuittaus (”luettu …”). Lähettämisen jälkeen viestejä ei tarkoituksella voi enää muuttaa eikä poistaa – emme mekään voi tehdä sitä normaalissa toiminnassa. Tämä on sovelluksen ydintoiminto, jotta sovitut asiat pysyvät jäljitettävissä. Poikkeus: poistaminen tietosuoja-asetuksen mukaisesta pyynnöstä (<a href="#10">kohta 10</a>). Oikeusperuste: tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta.</p>
+  <p><strong>Puhelimen mukainen aika:</strong> Ilman verkkoyhteyttä kirjoittamasi saapuu meille myöhemmin. Siksi tallennamme sovelluksen versiosta 1.0.23 alkaen jokaisen viestin yhteydessä myös ajan, jota puhelimesi näyttää, kun napautat ”Lähetä”. Jos aika on tulevaisuudessa tai ennen perheenne luomista, emme tallenna sitä. Jos se poikkeaa palvelimen mukaisesta ajankohdasta yli 10 minuuttia, viestin kohdalla lukee ”Kirjattu puhelimen mukaan …”, myös PDF-otteessa. Molemmat vanhemmat näkevät tämän, kun heillä on tämä sovellusversio. Emme voi tarkistaa, onko aika oikea, sillä puhelimen kello voi olla väärässä. Lähettämisen jälkeen aikaa ei voi enää muuttaa. Se säilyy tallennettuna yhtä kauan kuin viesti (<a href="#9">kohta 9</a>). Oikeusperuste: tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta.</p>
   <div class="note">
     <p><strong>Terveys viesteissä:</strong> Jos valitsette aiheen ”Terveys” tai kirjoitatte lapsenne sairauksista, hoidoista tai lääkkeistä, viestit ja kuvat voivat olla terveystietoja – ne kuuluvat erityisiin henkilötietoryhmiin (tietosuoja-asetuksen 9 artikla). Tällaiset tiedot ovat vapaaehtoisia; niitä syntyy vain, koska kirjoitatte ja lähetätte ne tietoisesti (tietosuoja-asetuksen 9 artiklan 2 kohdan a alakohta), jotta molemmat vanhemmat ovat ajan tasalla. Käsittelemme niitä vain toimittaaksemme viestin toiselle vanhemmalle ja tallentaaksemme sen historiaan; vain perheen vanhemmat voivat nähdä ne, läheiset eivät. Lukitusnäytössä näkyy aiheen ”Terveys” kohdalla vain ”Uusi viesti” ilman aihetta. Kirjoittakaa vain se, mitä toisen vanhemman todella pitää tietää.</p>
   </div>
 
   <h3>f) Kulut</h3>
-  <p>Nimitys, summa, kuka maksoi, jako, lapsi, kuva kuitista, tila (avoin, vahvistettu, hylätty syineen, tasattu) sekä kuka päätti ja milloin. Jos poistat kulun, se säilyy tallennettuna ja näkyy PDF-otteessa merkinnällä ”(poistettu)”. Oikeusperuste: tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta.</p>
+  <p>Nimitys, summa, kuka maksoi, jako, lapsi, kuva kuitista, tila (avoin, vahvistettu, hylätty syineen, tasattu) sekä kuka päätti ja milloin. Jos poistat kulun, se säilyy tallennettuna ja näkyy PDF-otteessa merkinnällä ”(poistettu)”. Sovelluksen versiosta 1.0.23 alkaen tallennamme myös jokaisen kulun yhteydessä puhelimen mukaisen ajan, kun napautat ”Tallenna” (katso kohta e). Se säilyy tallennettuna yhtä kauan kuin kulu, vaikka poistaisit kulun. Oikeusperuste: tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta.</p>
   <p>Ilman Perhe Pro -tilausta voitte lisätä enintään 5 kulua kalenterikuukautta ja perhettä kohti (molemmat vanhemmat yhteensä), Perhe Pro -tilauksella ilman kuukausirajaa. Tätä rajaa varten palvelimemme laskee kuukauden olemassa olevat merkinnät; lisätietoja ei tällöin synny.</p>
 
   <h3>g) Historia</h3>
@@ -191,7 +192,18 @@
     <li>katseluoikeutesi päättyy – <strong>jos olet läheinen</strong>; tämä ei vaikuta perheen tietoihin;</li>
     <li>koko perhe ja kaikki sen tiedot, myös kuvat ja kuitit, poistetaan – <strong>jos olit perheessä yksin</strong> (läheisiä ei lasketa mukaan) –, samoin kaikki läheisten katseluoikeudet sekä perheen kutsut ja kalenterilinkit. Läheisten tilit säilyvät, kunnes he poistavat ne itse.</li>
   </ul>
-  <p>Jos poistat lapsen, tapahtuman tai vuoroihin tehdyn poikkeuksen, sovellus piilottaa merkinnän. Palvelimellamme se säilyy, myös lapsen kansion tiedot, kunnes koko perhe poistetaan. Pyynnöstä poistamme nämä tiedot aiemmin: kirjoita meille osoitteeseen <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. Historiaan jäävät lapsen nimi, tapahtuman otsikko ja ajankohta sekä poikkeuksen päivämäärä.</p>
+  <p>Jos poistat lapsen, tapahtuman tai vuoroihin tehdyn poikkeuksen, sovellus piilottaa merkinnän heti. 30 päivän kuluttua poistamme tietokannastamme:</p>
+  <ul>
+    <li>nämä tapahtumat ja poikkeukset;</li>
+    <li>lapsesta kaikki lapsen kansion tiedot ja syntymäpäivän.</li>
+  </ul>
+  <p>Nämä säilyvät, kunnes koko perhe poistetaan:</p>
+  <ul>
+    <li>lapsen nimi ja väri, koska vuorot ja kulut viittaavat niihin;</li>
+    <li>lapsen tapahtumat, joita ette ole poistaneet erikseen;</li>
+    <li>vaihtopyynnöt perusteluineen ja vastauksineen sekä siirtymän paikka, jos se on ilmoitettu;</li>
+    <li>historia: kuka on lisännyt, muuttanut tai poistanut jotain ja milloin, sekä lapsen nimi, tapahtuman otsikko ja ajankohta, poikkeuksen ajanjakso ja tyyppi ja se, kumman vanhemman luona lapsi on näinä päivinä. Lapsen kansiosta näkyy vain, mitä tietoa on muutettu, esimerkiksi ”Allergiat”, mutta ei sisältöä.</li>
+  </ul>
   <p>Kun läheinen poistetaan tai hän lopettaa katseluoikeuden itse, se päättyy heti. Mitätöidyt kalenterilinkit sekä käytetyt, vanhentuneet tai perutut kutsut poistamme automaattisesti 30 päivän kuluttua, epäonnistuneet yritykset kutsukoodeilla yhden päivän kuluttua. Historian merkinnät (”… voi nyt katsella vuoroja ja tapahtumia” tai ”Katseluoikeus on päättynyt: …”, kummassakin vanhempien antama nimi) säilyvät muun historian tapaan.</p>
   <p>Kaupat, Paddle ja RevenueCat säilyttävät ostotositteita omien määräaikojensa mukaisesti. Tämä ei vaikuta lakisääteisiin säilytysvelvollisuuksiin. Lisätietoja: <a href="/fi/delete-account.html">Poista tili ja tiedot</a>.</p>
 

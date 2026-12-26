@@ -78,12 +78,13 @@
 
   <h3>e) Üzenetek</h3>
   <p>Szöveg, választható téma, a Család Próval üzenetenként legfeljebb 4 fotó, a szerver szerinti időpont és az olvasási visszaigazolás („elolvasva:”). Az üzeneteket az elküldés után szándékosan nem lehet módosítani vagy törölni – a szokásos működés során mi sem tehetjük meg. Ez az app egyik alapfunkciója, hogy a megbeszéltek követhetők maradjanak. Kivétel: eltávolítás a GDPR szerinti kérelemre (<a href="#10">10. pont</a>). Jogalap: GDPR 6. cikk (1) bekezdés b) pont.</p>
+  <p><strong>A telefon szerinti idő:</strong> Amit hálózat nélkül írsz, később érkezik meg hozzánk. Ezért az app 1.0.23-as verziójától minden üzenetnél azt az időpontot is tároljuk, amelyet a telefonod mutat, amikor a „Küldés” gombra koppintasz. Ha ez az időpont a jövőben van, vagy korábbi a családotok létrehozásánál, nem tároljuk. Ha több mint 10 perccel eltér a szerver szerinti időponttól, az üzenetnél „A telefon szerint rögzítve: …” szerepel, a PDF-kivonatban is. Ezt mindkét szülő látja, amint ez az appverzió van a telefonján. Hogy az időpont helyes-e, azt nem tudjuk ellenőrizni, mert a telefon órája járhat rosszul. Küldés után már nem módosítható. Ugyanaddig marad tárolva, mint az üzenet (<a href="#9">9. pont</a>). Jogalap: GDPR 6. cikk (1) bekezdés b) pont.</p>
   <div class="note">
     <p><strong>Egészség az üzenetekben:</strong> Ha az „Egészség” témát választjátok, vagy a gyereketek betegségeiről, kezeléseiről vagy gyógyszereiről írtok, az üzenetek és a fotók egészségügyi adatok lehetnek – ezek a személyes adatok különleges kategóriájába tartoznak (GDPR 9. cikk). Az ilyen adatok megadása önkéntes; csak azért keletkeznek, mert ti tudatosan leírjátok és elkülditek őket (GDPR 9. cikk (2) bekezdés a) pont), hogy mindkét szülő tudjon róluk. Csak azért kezeljük őket, hogy az üzenetet kézbesítsük a másik szülőnek, és az előzményekben tároljuk; csak a családhoz tartozó szülők láthatják őket, a hozzátartozók nem. A zárolási képernyőn az „Egészség” témánál csak az „Új üzenet” jelenik meg, téma nélkül. Kérjük, csak azt írjátok le, amit a másik szülőnek valóban tudnia kell.</p>
   </div>
 
   <h3>f) Költségek</h3>
-  <p>Megnevezés, összeg, ki fizetett, felosztás, gyerek, a nyugta fotója, állapot (nyitott, megerősítve, elutasítva az okkal együtt, kiegyenlítve), valamint hogy ki mikor döntött. Ha törölsz egy költséget, az tárolva marad, és a PDF-kivonatban „(törölve)” megjelöléssel szerepel. Jogalap: GDPR 6. cikk (1) bekezdés b) pont.</p>
+  <p>Megnevezés, összeg, ki fizetett, felosztás, gyerek, a nyugta fotója, állapot (nyitott, megerősítve, elutasítva az okkal együtt, kiegyenlítve), valamint hogy ki mikor döntött. Ha törölsz egy költséget, az tárolva marad, és a PDF-kivonatban „(törölve)” megjelöléssel szerepel. Az app 1.0.23-as verziójától minden költségnél is tároljuk a telefon szerinti időpontot, amikor a „Mentés” gombra koppintasz (lásd az e) pontot). Ugyanaddig marad tárolva, mint a költség, akkor is, ha a költséget törlöd. Jogalap: GDPR 6. cikk (1) bekezdés b) pont.</p>
   <p>Család Pro nélkül családonként és naptári hónaponként legfeljebb 5 költséget vehettek fel (a két szülő együtt), a Család Próval havi korlát nélkül. Ehhez a korláthoz a szerverünk megszámolja a hónap meglévő bejegyzéseit; további adatok ennek során nem keletkeznek.</p>
 
   <h3>g) Előzmények</h3>
@@ -191,7 +192,18 @@
     <li><strong>ha hozzátartozó vagy</strong>, véget ér a betekintésed; a család adatait ez nem érinti;</li>
     <li><strong>ha egyedül voltál a családban</strong> (a hozzátartozók ebbe nem számítanak bele), törlődik az egész család minden adatával együtt, a fotókat és a nyugtákat is beleértve, ugyanígy a hozzátartozók minden betekintése, a család meghívói és naptárlinkjei. A hozzátartozók fiókja megmarad, amíg ők maguk nem törlik.</li>
   </ul>
-  <p>Ha eltávolítasz egy gyereket, egy eseményt vagy egy kivételt a beosztásból, az app elrejti a bejegyzést. A szerverünkön tárolva marad, a gyerekmappa adataival együtt, amíg az egész családot nem törlik. Kérésre ezeket az adatokat korábban töröljük: írj nekünk a <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a> címre. Az előzményekben megmarad a gyerek neve, az esemény címe és időpontja, valamint a kivétel dátuma.</p>
+  <p>Ha eltávolítasz egy gyereket, egy eseményt vagy egy kivételt a beosztásból, az app azonnal elrejti a bejegyzést. 30 nap után ezeket töröljük az adatbázisunkból:</p>
+  <ul>
+    <li>az eltávolított eseményeket és kivételeket;</li>
+    <li>gyerek esetén a gyerekmappa minden adatát és a születésnapot.</li>
+  </ul>
+  <p>Az egész család törléséig tárolva marad:</p>
+  <ul>
+    <li>a gyerek neve és színe, mert a beosztás és a költségek hivatkoznak rájuk;</li>
+    <li>a gyereknek azok az eseményei, amelyeket nem távolítottatok el külön;</li>
+    <li>a cserekérések az indoklással, a válasszal és, ha megadtátok, az átadás helyével;</li>
+    <li>az előzmények: ki és mikor vett fel, módosított vagy távolított el valamit, a gyerek nevével, az esemény címével és időpontjával, a kivétel időszakával és fajtájával, valamint azzal, hogy a gyerek ezeken a napokon melyik szülőnél van. A gyerekmappánál csak az látszik, melyik adat módosult, például „Allergiák”, a tartalma nem.</li>
+  </ul>
   <p>Ha egy hozzátartozót eltávolítanak, vagy maga lép ki, a betekintése azonnal véget ér. A visszavont naptárlinkeket, valamint a beváltott, lejárt vagy visszavont meghívókat 30 nappal később automatikusan töröljük, a meghívókódoknál a sikertelen próbálkozásokat egy nap után. Az előzmények bejegyzései („… mostantól láthatja a beosztást és az eseményeket”, illetve „… betekintése megszűnt”, mindkettő azzal a névvel, amelyet a szülők megadtak) a többi előzményhez hasonlóan megmaradnak.</p>
   <p>A vásárlási bizonylatokat az áruházak, a Paddle és a RevenueCat a saját határidőik szerint őrzik meg. A jogszabályi megőrzési kötelezettségeket ez nem érinti. Bővebben: <a href="/hu/delete-account.html">Fiók és adatok törlése</a>.</p>
 

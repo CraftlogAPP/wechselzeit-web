@@ -78,12 +78,13 @@
 
   <h3>e) Beskeder</h3>
   <p>Tekst, valgfrit emne, med Familie Pro op til 4 fotos pr. besked, tidspunktet ifølge serveren og læsebekræftelsen (»læst«). Det er et bevidst valg, at beskeder ikke kan ændres eller slettes, når de er sendt – heller ikke af os i normal drift. Det er en kernefunktion i appen, så det er muligt at følge, hvad I har aftalt. Undtagelse: fjernelse efter anmodning i henhold til GDPR (<a href="#10">punkt 10</a>). Retsgrundlag: art. 6, stk. 1, litra b, i GDPR.</p>
+  <p><strong>Tid ifølge telefonen:</strong> Det, du skriver uden net, når først frem til os senere. Fra appversion 1.0.23 gemmer vi derfor for hver besked også den tid, som din telefon viser, når du trykker på »Send«. Ligger tiden i fremtiden eller før jeres familie blev oprettet, gemmer vi den ikke. Afviger den mere end 10 minutter fra tidspunktet ifølge serveren, står der »Registreret ifølge telefonen …« ved beskeden, også i PDF-udskriften. Det ser begge forældre, så snart de har denne appversion. Vi kan ikke kontrollere, om tiden passer, for uret på telefonen kan gå forkert. Når beskeden er sendt, kan tiden ikke længere ændres. Den gemmes lige så længe som beskeden (<a href="#9">punkt 9</a>). Retsgrundlag: art. 6, stk. 1, litra b, i GDPR.</p>
   <div class="note">
     <p><strong>Helbred i beskeder:</strong> Hvis I vælger emnet »Helbred« eller skriver om jeres barns sygdomme, behandlinger eller medicin, kan beskeder og fotos være helbredsoplysninger – en særlig kategori af personoplysninger (art. 9 i GDPR). Sådanne oplysninger er frivillige; de opstår kun, fordi I bevidst skriver og sender dem (art. 9, stk. 2, litra a, i GDPR), så begge forældre ved besked. Vi behandler dem kun for at levere beskeden til den anden forælder og gemme den i historikken; kun forældrene i familien kan se dem, ikke omsorgspersoner. Ved emnet »Helbred« vises kun »Ny besked« på låseskærmen, uden emne. Skriv kun det, som den anden forælder virkelig har brug for at vide.</p>
   </div>
 
   <h3>f) Udgifter</h3>
-  <p>Betegnelse, beløb, hvem der har betalt, fordeling, barn, foto af kvitteringen, status (åben, bekræftet, afvist med begrundelse, afregnet) samt hvem der har truffet afgørelsen, og hvornår. Hvis du sletter en udgift, bliver den ved med at være gemt og står i PDF-udskriften med tilføjelsen »(slettet)«. Retsgrundlag: art. 6, stk. 1, litra b, i GDPR.</p>
+  <p>Betegnelse, beløb, hvem der har betalt, fordeling, barn, foto af kvitteringen, status (åben, bekræftet, afvist med begrundelse, afregnet) samt hvem der har truffet afgørelsen, og hvornår. Hvis du sletter en udgift, bliver den ved med at være gemt og står i PDF-udskriften med tilføjelsen »(slettet)«. Fra appversion 1.0.23 gemmer vi også for hver udgift tiden ifølge telefonen, når du trykker på »Gem« (se litra e). Den gemmes lige så længe som udgiften, også hvis du sletter udgiften. Retsgrundlag: art. 6, stk. 1, litra b, i GDPR.</p>
   <p>Uden Familie Pro kan I tilføje op til 5 udgifter pr. kalendermåned og familie (begge forældre tilsammen), med Familie Pro uden månedsgrænse. Til denne grænse tæller vores server de udgifter, der allerede er tilføjet i måneden; der opstår ingen yderligere data.</p>
 
   <h3>g) Historik</h3>
@@ -191,7 +192,18 @@
     <li>ophører – <strong>hvis du er omsorgsperson</strong> – din læseadgang; familiens data berøres ikke af det;</li>
     <li>slettes – <strong>hvis du var alene i familien</strong> (omsorgspersoner tæller ikke med) – hele familien med alle data inklusive fotos og kvitteringer, og det samme gælder alle læseadgange for omsorgspersoner, invitationer og kalenderlinks i familien. Omsorgspersonernes konti består, indtil de selv sletter dem.</li>
   </ul>
-  <p>Hvis du fjerner et barn, en begivenhed eller en undtagelse fra planen, skjuler appen posten. På vores server bliver den liggende, også oplysningerne fra barnets mappe, indtil hele familien slettes. Hvis du ønsker det, sletter vi disse oplysninger tidligere: skriv til os på <a href="mailto:datenschutz@dexware.app">datenschutz@dexware.app</a>. I historikken bliver barnets navn, begivenhedens titel og tidspunkt og datoen for undtagelsen stående.</p>
+  <p>Hvis du fjerner et barn, en begivenhed eller en undtagelse fra planen, skjuler appen posten med det samme. Efter 30 dage sletter vi fra vores database:</p>
+  <ul>
+    <li>de fjernede begivenheder og undtagelser;</li>
+    <li>for et barn alle oplysninger fra barnets mappe og fødselsdagen.</li>
+  </ul>
+  <p>Dette bliver liggende, indtil hele familien slettes:</p>
+  <ul>
+    <li>barnets navn og farve, fordi planen og udgifterne henviser til dem;</li>
+    <li>barnets begivenheder, som I ikke har fjernet enkeltvis;</li>
+    <li>bytteanmodninger med begrundelse, svar og, hvis det er angivet, stedet for overleveringen;</li>
+    <li>historikken: hvem der har tilføjet, ændret eller fjernet noget, og hvornår, med barnets navn, begivenhedens titel og tidspunkt, undtagelsens periode og type, og hvilken forælder barnet er hos de dage. For barnets mappe står der kun, hvilken oplysning der er ændret, for eksempel »Allergier«, men ikke indholdet.</li>
+  </ul>
   <p>Hvis en omsorgsperson fjernes eller selv afslutter sin adgang, ophører læseadgangen med det samme. Tilbagekaldte kalenderlinks samt invitationer, der er brugt, udløbet eller trukket tilbage, sletter vi automatisk 30 dage senere, mislykkede forsøg med invitationskoder efter én dag. Posterne i historikken (»… kan nu se plan og begivenheder« eller »… har ikke længere læseadgang«, i begge tilfælde med det navn, forældrene har valgt) bevares ligesom resten af historikken.</p>
   <p>Købsbeviser opbevares af butikkerne, Paddle og RevenueCat efter deres egne frister. Lovbestemte opbevaringspligter berøres ikke. Mere om dette: <a href="/da/delete-account.html">Slet konto og data</a>.</p>
 
