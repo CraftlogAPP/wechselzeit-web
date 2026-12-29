@@ -6,7 +6,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 
 ## Was Wechselzeit macht
 
-- Betreuungsplan in 30 Sekunden: Betreuungsmodell (Wechselmodell Woche/Woche, 2-2-3, 2-2-5-5, jedes zweite Wochenende oder ein eigenes Muster über 1 bis 4 Wochen), Start-Datum und Uhrzeit der Übergabe wählen; Wechselzeit rechnet den Kalender für Monate im Voraus. Ferien, Feiertage und Urlaub als Ausnahme. Jeder Tag in der Farbe des Elternteils mit Buchstabe, auch bei Farbschwäche gut lesbar.
+- Betreuungsplan mit wenigen Tipps: Betreuungsmodell (Wechselmodell Woche/Woche, 2-2-3, 2-2-5-5, jedes zweite Wochenende oder ein eigenes Muster über 1 bis 4 Wochen), Start-Datum und Uhrzeit der Übergabe wählen; Wechselzeit rechnet den Kalender für Monate im Voraus. Ferien, Feiertage und Urlaub als Ausnahme. Jeder Tag in der Farbe des Elternteils mit Buchstabe, auch bei Farbschwäche gut lesbar.
 - Tage tauschen: Tage antippen, „Tausch anfragen“, auf Wunsch mit Gegenangebot und kurzer Begründung. Der andere Elternteil sagt mit einem Tipp ja oder nein, bei einem Ja ändert sich der Plan für beide. Jede Anfrage und Antwort bleibt mit Datum und Uhrzeit im Verlauf.
 - Termine für das Kind (Arzt, Schule, Training) mit „wer bringt, wer holt“.
 - Nachrichten: eigener, sachlicher Verlauf für Absprachen zum Kind, optional mit Thema (Übergabe, Gesundheit, Schule, Geld). Gesendete Nachrichten lassen sich in der App nachträglich nicht ändern oder löschen, die Uhrzeit kommt vom Server, gelesen wird angezeigt.
