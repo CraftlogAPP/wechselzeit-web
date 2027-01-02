@@ -44,6 +44,19 @@
   <link rel="stylesheet" href="site.css" />
   <script>(function(){try{var t=localStorage.getItem('wz-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <style id="hm-css">.hm{display:none}@media(max-width:560px){html{scroll-padding-top:58px;scroll-behavior:smooth}.top nav a{display:none}.hm{--hm-l:4px;display:block;position:sticky;top:0;margin:0 -16px;z-index:30;height:48px;background:var(--bg);border-bottom:1px solid transparent;box-sizing:border-box;will-change:transform,opacity;transition:transform .25s cubic-bezier(.3,.1,.2,1),opacity .06s linear,border-color .2s}.hm.weg{transform:translateY(-100%);opacity:0;pointer-events:none;transition:transform .25s cubic-bezier(.4,0,.6,1),opacity .09s linear .16s,border-color .2s}.hm.weg div{opacity:0;transition:opacity .13s linear}.hm.linie{border-bottom-color:var(--line)}.hm div{display:flex;height:48px;padding:0 44px 0 var(--hm-l);overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;transition:opacity .22s linear .04s;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--hm-l),#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--hm-l),#000 calc(100% - 44px),transparent)}.hm div::-webkit-scrollbar{display:none}.hm a{position:relative;z-index:0;flex:none;display:flex;align-items:center;height:48px;padding:0 12px;color:var(--ink-soft);font-size:14.5px;font-weight:500;line-height:1;white-space:nowrap;text-decoration:none;-webkit-tap-highlight-color:transparent;transition:color .2s}.hm a::before{content:"";position:absolute;z-index:-1;inset:7px 0;border-radius:99px;background:color-mix(in oklab,var(--a-base) 20%,transparent);opacity:0;transition:opacity .2s}.hm a:active,.hm a[aria-current]{color:var(--ink)}.hm a[aria-current]::before{opacity:1}.hm a{scroll-margin:-60px 0 60px}.hm a:focus-visible{outline:2px solid var(--a-base);outline-offset:-5px;border-radius:14px}}@media(max-width:345px){.hm a{padding:0 7px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hm,.hm.weg,.hm div,.hm.weg div,.hm a,.hm a::before{transition:none}}</style>
+<style>
+/* Film als Karte neben dem Text (Mietzeuge, Wechselzeit, Hourlapse): überall das Hochformat 4:5. Das Standbild steht zuerst da. */
+.film-karte{position:relative;width:100%;max-width:440px;margin:0 auto}.film-karte .film-bild{position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:28px;background:#0b0f15}.film-karte img,.film-karte video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.film-karte video{opacity:0;transition:opacity .4s}.film-karte.laeuft video{opacity:1}
+.film-karte .film-knopf{position:absolute;z-index:2;right:16px;top:16px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:rgba(6,12,20,.66);color:#fff;cursor:pointer;transition:background .2s,border-color .2s}.film-knopf:hover{background:rgba(6,12,20,.9);border-color:rgba(255,255,255,.6)}.film-knopf:focus-visible{outline:3px solid #fff;outline-offset:2px}.film-knopf svg{width:20px;height:20px;fill:currentColor}.film-knopf .spiel,.film-knopf.steht .halt{display:none}.film-knopf.steht .spiel{display:block}
+.film-text{max-width:440px;margin:10px auto 0;font-size:14px;line-height:1.5;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.film video,.film-knopf{display:none}}
+@media print{.film video,.film-knopf{display:none}}
+/* Ton-Knopf neben dem Knopf zum Anhalten */
+.film-ton{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:7px;min-width:44px;height:44px;padding:0 15px 0 12px;border:1px solid rgba(255,255,255,.3);border-radius:22px;background:rgba(6,12,20,.66);color:#fff;font-family:inherit;font-size:14px;font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;pointer-events:auto;transition:background .2s,border-color .2s}.film-ton:hover{background:rgba(6,12,20,.9);border-color:rgba(255,255,255,.6)}.film-ton:focus-visible{outline:3px solid var(--accent,#fff);outline-offset:3px}.film-ton svg{flex:none;width:21px;height:21px;fill:currentColor}.film-ton .strich{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.film-ton .an,.film-ton.toent .aus{display:none}.film-ton.toent .an{display:block}
+@media (max-width:900px){.film-hoch .film-ton{right:68px;bottom:-22px}}@media (min-width:561px) and (max-width:900px){.film-hoch .film-ton{right:calc(12% + 52px)}}@media (min-width:901px){.film-breit .film-ton{right:calc(max(22px,50% - 538px) + 52px);top:22px}}.film-karte .film-ton{right:68px;top:16px}
+@media (prefers-reduced-motion:reduce){.film-ton{display:none}}@media print{.film-ton{display:none}}
+.film-karte+.film-text{color:var(--ink-soft)}
+</style>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -80,10 +93,7 @@
         <p class="hint">Am PC? <a href="https://dashboard.dexware.app/app/wechselzeit">Wechselzeit im Browser öffnen</a> – mit demselben Konto wie in der App.</p>
       </div>
 
-      <div class="kopfbild">
-        <div class="tel hinten"><span class="s"><img src="img/app/monat-440.webp" srcset="img/app/monat-440.webp 440w, img/app/monat-800.webp 800w" sizes="230px" width="800" height="1117" alt="Monatskalender Dezember in der App: jeder Tag in der Farbe von Anna oder Tom" decoding="async" /></span></div>
-        <div class="tel"><span class="s"><img src="img/app/heute-440.webp" srcset="img/app/heute-440.webp 440w, img/app/heute-800.webp 800w" sizes="270px" width="800" height="1341" alt="Wechselzeit am Handy: Heute bei Tom, nächste Übergabe Montag 28. Dezember, 18 Uhr (Beispieldaten)" decoding="async" /></span></div>
-      </div>
+      <div><div class="film film-karte" data-film="assets/film/hoch.mp4" data-gross="08" data-halt="Film anhalten" data-spiel="Film abspielen" data-ton-an="Ton einschalten" data-ton-aus="Ton ausschalten"><div class="film-bild"><img src="assets/film/hoch-gross.webp" width="1296" height="1620" alt="Wechselzeit auf dem Handy: „Heute bei Anna“, davor sieben Steine für die Wochentage, auf dem ersten steht ein Kinderrucksack (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></div></div><p class="film-text">Im Film: Tom möchte einen Tag tauschen und schreibt dazu, warum. Anna nimmt an, der Plan ist aktualisiert, und am Mittwoch steht der Rucksack bei Tom. Beispiel mit erfundenen Namen.</p></div>
     </section>
 
     <section class="block" id="plan" aria-labelledby="h-plan">
@@ -251,5 +261,71 @@
   </footer>
 </div>
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement;var cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var n=cur==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('wz-theme',n);}catch(e){}});})();</script>
+  <script>
+    // Film im Kopf: Das Standbild steht sofort da, der Film lädt erst nach der Seite und nur, solange er im Bild ist.
+    // AV1 zuerst (schärfer bei gleicher Größe), sonst H.264. Mit data-gross gibt es beide auch in groß, bei langsamer Leitung oder schwachem Gerät laden die kleinen. Stockt oder ruckelt der große trotzdem, geht es an derselben Stelle mit dem kleinen weiter, einmal je Besuch und nie zurück. „Bewegung reduzieren“: nur das Standbild. Datensparen: Standbild, der Abspielknopf lädt die kleinen. Startet der Film nicht von selbst, steht der Knopf auch da.
+    // Ton (nur mit data-ton-an): Der Film startet immer stumm. Der Knopf schaltet den Ton ein und beginnt von vorn. Außer Sicht, im Hintergrund oder wenn ein anderer Film tönt, ist er wieder stumm. Gemerkt wird nichts.
+    (function () {
+      var ruhig = matchMedia('(prefers-reduced-motion: reduce)'), breit = matchMedia('(min-width:901px)'), netz = navigator.connection || {};
+      var spar = netz.saveData || /2g/.test(netz.effectiveType || '') || matchMedia('(prefers-reduced-data: reduce)').matches, klein = spar || netz.effectiveType === '3g' || netz.downlink < 1.2 || navigator.deviceMemory < 3, halt = !!spar;
+      function bau(f) {
+        var v = document.createElement('video'), q = f.getAttribute('data-film'), k = document.createElement('button'), sicht = !('IntersectionObserver' in window), rest, stelle = 0, lief = 0, zahl = 0, zurueck = 0, wort = f.getAttribute('data-ton-an'), t = wort && document.createElement('button'), g = !klein && f.getAttribute('data-gross'), liste = [];
+        v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
+        ['muted', 'playsinline', 'disablepictureinpicture', 'disableremoteplayback'].forEach(function (a) { v.setAttribute(a, ''); }); v.setAttribute('aria-hidden', 'true');
+        function datei(ende, stufe) { if (!stufe || v.canPlayType('video/mp4; codecs="av01.0.' + stufe + 'M.08' + (t ? ', mp4a.40.2' : '') + '"')) liste.push(q.replace('.mp4', ende + '.mp4')); }
+        if (g) { datei('-gross-av1', g); datei('-gross'); } datei('-av1', '08'); datei('');
+        k.type = 'button'; k.innerHTML = '<svg class="halt" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="spiel" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+        function zeigTon() { if (!t) return; var z = v.muted ? 'an' : 'aus', w = f.getAttribute('data-ton-' + z); t.className = 'film-ton' + (v.muted ? '' : ' toent'); t.lastChild.textContent = w; t.setAttribute('aria-label', f.getAttribute('data-ton-' + z + '-lang') || w); }
+        function stumm() { if (!v.muted) { v.muted = true; zeigTon(); } }
+        function zeig() { k.className = 'film-knopf' + (v.paused ? ' steht' : ''); k.setAttribute('aria-label', f.getAttribute(v.paused ? 'data-spiel' : 'data-halt')); if (!k.parentNode) { if (t) f.appendChild(t); f.appendChild(k); } }
+        function los() { if (halt || !sicht || ruhig.matches) return; if (!v.src) v.src = liste[0]; var p = v.play(); if (p) p.catch(function (e) { if (e.name !== 'NotAllowedError') return; if (!v.muted) { stumm(); return los(); } zeig(); }); }
+        // Umschalten: Das letzte Bild bleibt stehen, bis der kleine an derselben Stelle ist. Ton und Pause bleiben, wie sie sind
+        function wechsel() {
+          if (!/-gross/.test(liste[0])) return;
+          klein = true; stelle = v.currentTime; liste = liste.filter(function (d) { return !/-gross/.test(d); });
+          rest = document.createElement('canvas'); rest.className = 'film-rest'; rest.style.cssText = 'position:absolute;object-fit:cover;' + ['left', 'top', 'width', 'height'].map(function (a) { return a + ':' + getComputedStyle(v)[a]; }).join(';');
+          try { rest.width = v.videoWidth; rest.height = v.videoHeight; rest.getContext('2d').drawImage(v, 0, 0); v.after(rest); } catch (x) {}
+          v.addEventListener('loadedmetadata', function () { v.addEventListener('seeked', function () { setTimeout(function () { rest.remove(); }, 80); }, { once: true }); v.currentTime = stelle; }, { once: true });
+          v.src = liste[0]; los();
+        }
+        // Nicht umschalten, wenn der Film nur angehalten war: Pause gedrückt, außer Sicht, Seite im Hintergrund oder eben erst zurück
+        function da() { return !v.paused && sicht && !document.hidden; }
+        function stockt() { if (!da() || v.readyState > 2) return; if (Date.now() - zurueck < 2000) setTimeout(stockt, 500); else wechsel(); }
+        v.addEventListener('waiting', function () { if (lief && !v.seeking) setTimeout(stockt, ++zahl > 2 ? 0 : 500); });
+        document.addEventListener('visibilitychange', function () { zurueck = Date.now(); });
+        // Schwaches Gerät: Fehlt nach den ersten Sekunden fast jedes dritte Bild, war der große zu viel
+        function ruckelt() { var b = v.getVideoPlaybackQuality && v.getVideoPlaybackQuality(); if (b && da() && zurueck < lief && b.totalVideoFrames > 30 && b.droppedVideoFrames > b.totalVideoFrames * .3) wechsel(); }
+        v.addEventListener('playing', function () { if (!lief) { lief = Date.now(); setTimeout(ruckelt, 3500); } f.classList.add('laeuft'); zeig(); }); v.addEventListener('pause', zeig);
+        v.addEventListener('error', function () { liste.shift(); if (liste.length) { v.src = liste[0]; return los(); } f.classList.remove('laeuft'); v.remove(); if (rest) rest.remove(); k.remove(); if (t) t.remove(); });
+        k.addEventListener('click', function () { if (v.paused) { halt = false; zurueck = Date.now(); los(); } else { halt = true; v.pause(); } });
+        if (t) {
+          t.type = 'button'; t.innerHTML = '<svg class="aus" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="strich" d="M15.5 9.5l5 5m0-5l-5 5"/></svg><svg class="an" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="strich" d="M15.2 9a4.2 4.2 0 0 1 0 6m2.6-8.6a8 8 0 0 1 0 11.2"/></svg><span></span>'; zeigTon();
+          t.addEventListener('click', function () {
+            if (!v.muted) return stumm();
+            document.dispatchEvent(new CustomEvent('film-ton', { detail: v }));
+            v.muted = false; halt = false; stelle = 0; try { v.currentTime = 0; } catch (e) {} zeigTon(); if (sicht) los(); else stumm();
+          });
+          v.addEventListener('volumechange', zeigTon);
+          document.addEventListener('film-ton', function (e) { if (e.detail !== v) stumm(); });
+          document.addEventListener('visibilitychange', function () { if (document.hidden) stumm(); else los(); }); addEventListener('pagehide', stumm);
+        }
+        f.querySelector('.film-bild').appendChild(v); f.film = los; if (spar) zeig();
+        if (sicht) los(); else new IntersectionObserver(function (es) { sicht = es[es.length - 1].isIntersecting; zurueck = Date.now(); if (sicht) los(); else { stumm(); if (!v.paused) v.pause(); } }, { threshold: .1 }).observe(f);
+        ruhig.addEventListener('change', function () { if (ruhig.matches) { stumm(); v.pause(); f.classList.remove('laeuft'); } else los(); });
+      }
+      // Fragt den Browser, ob das Gerät den großen flüssig abspielt. Keine Antwort nach 0,4 s: Dann zählt nur die Leitung
+      function frage(f, dann) {
+        var m = navigator.mediaCapabilities, g = f.getAttribute('data-gross'), q = f.classList.contains('film-breit'), av = g && 'av01.0.' + g + 'M.08', fertig = function () { if (dann) dann(); dann = null; };
+        if (klein || !g || !m || !m.decodingInfo) return fertig();
+        if (!document.createElement('video').canPlayType('video/mp4; codecs="' + av + '"')) av = '';
+        try { m.decodingInfo({ type: 'file', video: { contentType: 'video/mp4; codecs="' + (av || 'avc1.640028') + '"', width: av ? q ? 2560 : 1296 : q ? 1920 : 1080, height: av ? q ? 1440 : 1620 : q ? 1080 : 1350, bitrate: 1700000, framerate: 30 } }).then(function (a) { if (dann && a.supported && !a.smooth) klein = true; fertig(); }, fertig); } catch (x) { return fertig(); }
+        setTimeout(fertig, 400);
+      }
+      function start() { var f = document.querySelector(breit.matches ? '.film-breit,.film-karte' : '.film-hoch,.film-karte'); if (f && !ruhig.matches) { if (f.film) f.film(); else if (!f.fragt) { f.fragt = 1; frage(f, function () { bau(f); }); } } }
+      function dann() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(start); }
+      if (document.readyState === 'complete') dann(); else addEventListener('load', dann);
+      breit.addEventListener('change', start); ruhig.addEventListener('change', start);
+    })();
+  </script>
 </body>
 </html>
